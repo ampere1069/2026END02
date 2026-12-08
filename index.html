@@ -1,0 +1,900 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2026 年度尾牙｜第二次籌備會議簡報</title>
+<meta name="description" content="職工福利委員會 2026 年度尾牙第二次籌備會議互動式簡報：活動規劃、過往痛點、六大決議、當日流程、12 人分工與待辦事項。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* 尾牙配色：酒紅為主、香檳金為輔；1920×1080 固定舞台，依視窗等比縮放 */
+:root{--navy:#7B1E2B;--navy2:#9A2A3A;--brown:#A87420;--tint:#F8F0EE;--sand:#FBF5EA;--line:#EADFDC;--grey:#8E8786;--red:#B42318;--green:#3B6D2A;--gold:#D9B46A;
+--f:'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif;
+--h1:48px;--h2:42px;--p:36px;--meta:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#E9DEDB;font-family:var(--f)}
+#vp{position:fixed;inset:0}
+#stage{width:1920px;height:1080px;position:absolute;left:0;top:0;background:#fff;overflow:hidden;transform-origin:0 0}
+.slide{position:absolute;inset:0;padding:76px 120px 130px;display:flex;flex-direction:column;visibility:hidden}
+.slide.on{visibility:visible}
+p,li{font-size:var(--p);line-height:1.5;color:#1d1416}
+h3{font-size:var(--h2);font-weight:700;color:var(--brown);line-height:1.3;letter-spacing:.5px}
+.hd{margin-bottom:52px}
+.kick{font-size:var(--meta);letter-spacing:4px;color:var(--grey);font-weight:500;margin-bottom:14px}
+.h1{font-size:var(--h1);font-weight:900;color:var(--navy);letter-spacing:1px;line-height:1.25}
+.h2{font-size:var(--h2);font-weight:400;color:var(--brown);margin-top:10px;line-height:1.35}
+.body{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center}
+.ft{position:absolute;left:120px;bottom:52px;font-size:var(--meta);color:var(--grey);letter-spacing:1px}
+.pnav{position:absolute;right:96px;bottom:36px;display:flex;align-items:center;gap:18px;z-index:5}
+.pnav button{width:64px;height:64px;border-radius:50%;border:none;background:var(--navy);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 16px rgba(123,30,43,.25);transition:transform .2s,background .2s}
+.pnav button:hover{background:var(--brown);transform:scale(1.06)}
+.pnav button:focus-visible{outline:4px solid var(--gold);outline-offset:3px}
+.pnav svg{width:26px;height:26px}
+#pg{font-size:26px;font-weight:700;color:var(--navy);letter-spacing:2px;min-width:110px;text-align:center;font-variant-numeric:tabular-nums}
+svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic{width:88px;height:88px;flex:none;border-radius:50%;background:var(--navy);display:grid;place-items:center;color:#fff}
+.ic svg{width:40px;height:40px}
+.ic.brown{background:var(--brown)}.ic.red{background:var(--red)}.ic.grey{background:#A9A1A0}
+.card{background:var(--tint);border-radius:28px;padding:44px 48px;box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 14px 34px rgba(123,30,43,.07)}
+.row{display:flex;align-items:center;gap:36px}
+.num{font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:22px;font-weight:700;color:#fff;background:var(--brown);border-radius:999px;padding:4px 16px;vertical-align:middle;letter-spacing:1px}
+.tag.n{background:var(--navy)}.tag.g{background:#A9A1A0}
+/* tools */
+.tools{position:fixed;top:calc(12px + env(safe-area-inset-top));right:calc(12px + env(safe-area-inset-right));display:flex;gap:8px;z-index:10;opacity:.6;transition:opacity .25s}
+.tools:hover,.tools:focus-within,body.editing .tools{opacity:1}
+.tools button{height:40px;min-width:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--navy);display:flex;align-items:center;gap:8px;cursor:pointer;font:500 15px var(--f)}
+.tools svg{width:17px;height:17px}
+body.editing [contenteditable]{outline:2px dashed var(--gold);outline-offset:4px;cursor:text}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 22px;border-radius:22px;font:15px var(--f);opacity:0;transition:opacity .3s;pointer-events:none;z-index:11}
+.toast.show{opacity:1}
+.rotate-hint{position:fixed;left:50%;top:14px;transform:translateX(-50%);background:#1d1416;color:#fff;font:14px var(--f);padding:8px 10px 8px 16px;border-radius:20px;display:none;align-items:center;gap:10px;z-index:12}
+.rotate-hint button{border:none;background:var(--gold);color:#1d1416;border-radius:14px;padding:4px 12px;font:600 13px var(--f);cursor:pointer}
+@media (orientation:portrait) and (max-width:820px){.rotate-hint.show{display:flex}}
+@media (max-width:700px){.tools button span{display:none}.tools button{height:34px;min-width:34px;padding:0 9px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== hero & end（沿用原版） ===== */
+.hx{position:absolute;inset:0;display:grid;grid-template-rows:auto 1fr 112px;z-index:2}
+.slide.hero{padding:0;background:#050B18;color:#F2EEE8;--sig:#D9B48A;--sigd:rgba(217,180,138,.14);--dim:rgba(242,238,232,.5);--ghost:rgba(242,238,232,.08)}
+.hx-bg,.hx-media{position:absolute;inset:0;overflow:hidden}
+.hx-media{background:radial-gradient(ellipse 70% 60% at 50% 45%,#13305A 0%,#0A1A33 45%,#050B18 100%)}
+.hx-cam{position:absolute;inset:-4%;will-change:transform}
+.hx-cam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85) brightness(.6) contrast(1.08);transform:scale(1.1)}
+#hx-pt{position:absolute;inset:0;width:1920px;height:1080px}
+.hx-veil{position:absolute;inset:0;background:radial-gradient(ellipse 80% 90% at 50% 45%,rgba(5,11,24,.12) 0%,rgba(5,11,24,.7) 100%),linear-gradient(180deg,rgba(5,11,24,.55) 0%,transparent 26%,transparent 60%,rgba(5,11,24,.94) 100%)}
+@keyframes hxg{0%{transform:translate(0,0)}20%{transform:translate(-3%,4%)}40%{transform:translate(5%,-2%)}60%{transform:translate(-4%,-5%)}80%{transform:translate(3%,3%)}100%{transform:translate(-2%,-2%)}}
+.hx-grain{position:absolute;inset:-50%;width:200%;height:200%;opacity:.05;animation:hxg .4s steps(1) infinite;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.87' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:188px}
+.hx-scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,.05) 3px,rgba(0,0,0,.05) 4px)}
+.hx-sweep{position:absolute;top:-18%;bottom:-18%;width:650px;opacity:0;mix-blend-mode:screen;filter:blur(18px);transform:skewX(-13deg);background:linear-gradient(90deg,transparent,rgba(217,180,138,.12) 44%,rgba(255,240,222,.2) 50%,rgba(217,180,138,.07) 57%,transparent)}
+.hx-sweep.a{left:-880px}
+.hx-sweep.b{right:-920px;width:460px;transform:skewX(17deg);background:linear-gradient(90deg,transparent,rgba(110,150,220,.07),rgba(230,220,255,.14),transparent)}
+.hx-energy{position:absolute;left:-340px;bottom:-360px;width:980px;height:980px;border-radius:50%;opacity:0;mix-blend-mode:screen;filter:blur(22px);background:radial-gradient(circle,rgba(217,180,138,.15),rgba(43,74,128,.12) 36%,transparent 69%)}
+.hx-glow{position:absolute;width:560px;height:560px;border-radius:50%;left:0;top:0;background:radial-gradient(circle,var(--sigd) 0%,transparent 65%);transform:translate(-50%,-50%);pointer-events:none;opacity:0}
+.hx-vrule{position:absolute;left:50px;top:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,var(--ghost) 14%,var(--ghost) 86%,transparent);transform:scaleY(0);transform-origin:top}
+.hx-corner{position:absolute;width:44px;height:44px;opacity:0}
+.hx-corner svg{width:100%;height:100%}
+.hx-corner path{stroke:rgba(217,180,138,.6)}
+.hx-corner.tl{top:44px;left:72px}
+.hx-corner.br{bottom:120px;right:72px;transform:rotate(180deg)}
+.hx-corner.br path{stroke:rgba(217,180,138,.3)}
+.hx-top{display:flex;justify-content:space-between;align-items:center;padding:52px 140px 0 140px}
+.hx-brand{font:500 18px var(--f);letter-spacing:.36em;color:var(--dim);text-transform:uppercase}
+.hx-tr{display:flex;align-items:center;gap:44px}
+.hx-item{font:400 16px var(--f);letter-spacing:.28em;color:rgba(242,238,232,.32)}
+.hx-live{display:flex;align-items:center;gap:10px;font:500 16px var(--f);letter-spacing:.2em;color:var(--sig)}
+.hx-live::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--sig);box-shadow:0 0 8px var(--sig);animation:hxlp 2s ease infinite}
+@keyframes hxlp{0%,100%{opacity:1}50%{opacity:.2}}
+.hx-vbtn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px;border:1px solid rgba(217,180,138,.3);background:rgba(5,11,24,.6);color:var(--dim);font:500 15px var(--f);letter-spacing:.2em;cursor:pointer;border-radius:22px}
+.hx-vbtn svg{width:12px;height:12px;fill:var(--sig)}
+.hx-vbtn:hover{border-color:var(--sig);color:#F2EEE8}
+.hx-vbtn:focus-visible,.hx-btn:focus-visible{outline:2px solid #F2EEE8;outline-offset:3px}
+.hx-stage{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 140px}
+.hx-eye{display:flex;align-items:center;gap:18px;margin-bottom:44px}
+.hx-eye i{width:40px;height:1px;background:var(--sig)}
+.hx-eye span{font:500 18px var(--f);letter-spacing:.44em;color:var(--sig);text-transform:uppercase}
+.hx-tb{position:relative;margin-bottom:46px}
+.hx-line{display:block;overflow:hidden;line-height:1.12;padding:0 .04em}
+.hx-in{display:block;font:900 132px var(--f);letter-spacing:.06em;color:#F2EEE8;will-change:transform}
+.hx-in.grad{font-size:112px;letter-spacing:.32em;margin-right:-.32em;background:linear-gradient(92deg,#F2EEE8 10%,var(--sig) 90%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hx-g{position:absolute;inset:0;font:900 132px var(--f);letter-spacing:.06em;line-height:1.12;opacity:0;pointer-events:none}
+@keyframes hgc1{0%,100%{clip-path:inset(0 0 96% 0);transform:translate(-5px,0)}25%{clip-path:inset(20% 0 66% 0);transform:translate(4px,0)}55%{clip-path:inset(58% 0 22% 0);transform:translate(-3px,0)}80%{clip-path:inset(83% 0 3% 0);transform:translate(5px,0)}}
+@keyframes hgc2{0%,100%{clip-path:inset(95% 0 0 0);transform:translate(4px,0)}30%{clip-path:inset(15% 0 72% 0);transform:translate(-5px,0)}65%{clip-path:inset(62% 0 18% 0);transform:translate(3px,0)}}
+.hx-div{width:620px;height:1px;background:linear-gradient(90deg,transparent,var(--sig),transparent);clip-path:inset(0 100% 0 0);margin-bottom:34px}
+.hx-subclip{overflow:hidden;margin-bottom:52px}
+.hx-sub{font:300 30px var(--f);letter-spacing:.12em;color:var(--dim);line-height:1.6}
+.hx-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:14px;height:64px;padding:0 40px;border:none;border-radius:32px;background:var(--sig);color:#050B18;font:700 22px var(--f);letter-spacing:.3em;cursor:pointer}
+.hx-btn::after{content:'';position:absolute;top:-2px;left:-130%;width:50%;height:110%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg)}
+.hx-btn:hover{background:#E8C9A4}
+.hx-btn:hover::after{animation:hxsh .45s ease}
+@keyframes hxsh{0%{left:-130%}100%{left:140%}}
+.hx-strip{display:flex;align-items:center;gap:56px;padding:30px 140px 112px;border-top:1px solid var(--ghost)}
+.hx-stat{display:flex;flex-direction:column;gap:6px}
+.hx-sv{font:900 44px var(--f);color:#F2EEE8;line-height:1;font-variant-numeric:tabular-nums}
+.hx-sv em{font-style:normal;font-weight:500;font-size:24px;color:var(--sig);margin:0 6px}
+.hx-sl{font:400 16px var(--f);letter-spacing:.3em;color:rgba(242,238,232,.38)}
+.hx-sep{width:1px;height:40px;background:var(--ghost)}
+.hx-ticker{position:absolute;left:0;right:0;bottom:0;height:52px;z-index:3;border-top:1px solid var(--ghost);display:flex;align-items:center;overflow:hidden;opacity:0;background:rgba(5,11,24,.5)}
+.hx-badge{flex:none;padding:0 22px;font:700 16px var(--f);letter-spacing:.3em;color:var(--sig);border-right:1px solid var(--ghost)}
+.hx-tks{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.hx-tki{display:flex;white-space:nowrap;animation:hxtk 34s linear infinite}
+.hx-tki span{font:400 16px var(--f);letter-spacing:.24em;color:rgba(242,238,232,.32);padding:0 36px}
+.hx-tki b{color:var(--sig);opacity:.6;margin:0 18px;font-weight:400}
+@keyframes hxtk{to{transform:translateX(-50%)}}
+#stage.is-hero .pnav{bottom:84px}
+#stage.is-hero .pnav button{background:rgba(242,238,232,.08);border:1px solid rgba(217,180,138,.45);box-shadow:none;color:#F2EEE8}
+#stage.is-hero .pnav button:hover{background:#D9B48A;color:#050B18}
+#stage.is-hero #pg{color:#F2EEE8}
+.slide.hero:not(.on) .hx-grain,.slide.hero:not(.on) .hx-tki,.slide.hero:not(.on) .hx-live::before{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.hx-grain,.hx-tki,.hx-live::before{animation:none}
+.hx-sweep,.hx-energy{display:none}}
+.hx-vbtn svg[hidden]{display:none}
+.hx-top{padding-right:360px}
+.hx-corner.br{bottom:210px}
+.hx-div{margin-bottom:0}
+.slide.endpg{padding:0;background:#03060E;color:#F6F2EC;--gd:#D9B48A;--soft:rgba(246,242,236,.68);--dim:rgba(246,242,236,.4);--ln:rgba(246,242,236,.18);--lns:rgba(246,242,236,.42);
+ background:radial-gradient(circle at 65% 45%,rgba(217,180,138,.13),transparent 520px),radial-gradient(circle at 20% 72%,rgba(80,120,200,.10),transparent 380px),linear-gradient(135deg,#02040B 0%,#081530 48%,#02040B 100%)}
+#end-field,.en-stars,.en-scan,.en-vig,.en-noise{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none}
+#end-field{opacity:.85}
+.en-stars{opacity:.45;background-image:radial-gradient(1.5px 1.5px at 14% 24%,rgba(255,255,255,.9),transparent),radial-gradient(1.5px 1.5px at 72% 18%,rgba(255,255,255,.7),transparent),radial-gradient(1.5px 1.5px at 82% 58%,rgba(217,180,138,.8),transparent),radial-gradient(1.5px 1.5px at 27% 76%,rgba(255,255,255,.6),transparent),radial-gradient(1.5px 1.5px at 46% 48%,rgba(255,255,255,.8),transparent);background-size:930px 930px,1020px 1020px,740px 740px,830px 830px,640px 640px}
+.en-scan{opacity:.4;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 72% 62% at 50% 50%,#000 0 42%,transparent 82%);mask-image:radial-gradient(ellipse 72% 62% at 50% 50%,#000 0 42%,transparent 82%)}
+.en-vig{background:radial-gradient(ellipse 58% 44% at 52% 50%,transparent 0 44%,rgba(0,0,0,.3) 76%,rgba(0,0,0,.7) 100%),linear-gradient(90deg,rgba(0,0,0,.45),transparent 28% 72%,rgba(0,0,0,.45))}
+.en-frame{position:absolute;inset:28px;border:1px solid var(--ln);box-shadow:inset 0 0 140px rgba(217,180,138,.04)}
+.en-frame::before,.en-frame::after{position:absolute;width:52px;height:52px;content:"";border-color:var(--gd)}
+.en-frame::before{top:-1px;left:-1px;border-top:2px solid;border-left:2px solid}
+.en-frame::after{right:-1px;bottom:-1px;border-right:2px solid;border-bottom:2px solid}
+.en-noise{opacity:.08;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+.en-main{position:absolute;inset:0;display:grid;grid-template-rows:auto 1fr auto;padding:70px 110px 64px}
+.en-top,.en-bot{display:flex;align-items:center;justify-content:space-between;gap:20px;color:var(--dim);font:700 16px 'Space Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
+.en-brand{display:flex;align-items:center;gap:16px}
+.en-brand strong{color:#F6F2EC;font:400 40px 'Bebas Neue','Arial Narrow',sans-serif;letter-spacing:.12em;transform:skewX(-9deg)}
+.en-brand i{width:1px;height:20px;background:var(--lns)}
+.en-coords{display:flex;gap:18px;align-items:center}
+.en-coords span+span::before{display:inline-block;width:7px;height:7px;margin-right:18px;content:"";border-radius:50%;background:var(--gd);box-shadow:0 0 14px var(--gd);vertical-align:middle}
+.en-bot{font-family:var(--f);letter-spacing:.2em;font-weight:500;font-size:18px}
+.en-hero{display:grid;align-content:center;justify-items:start;padding-left:90px}
+.en-rule{display:flex;align-items:center;gap:14px;width:620px;margin-bottom:34px;color:var(--soft);font:700 18px 'Space Mono',monospace;letter-spacing:.18em;text-transform:uppercase}
+.en-rule::before,.en-rule::after{height:1px;content:"";background:linear-gradient(90deg,var(--gd),rgba(255,255,255,.08))}
+.en-rule::before{width:80px}
+.en-rule::after{flex:1}
+.en-h1{margin:0;color:#F6F2EC;font:900 210px var(--f);line-height:1;letter-spacing:.02em;white-space:nowrap;text-shadow:0 0 40px rgba(217,180,138,.14),0 22px 80px rgba(0,0,0,.5);perspective:800px}
+.en-ch{display:inline-block;transform-origin:50% 82%}
+.en-dither{width:340px;height:8px;margin:30px 0 32px;opacity:.6;background-image:repeating-linear-gradient(90deg,var(--gd) 0 3px,transparent 3px 12px);transform-origin:left center}
+.en-en{margin:0;color:var(--gd);font:400 150px 'Bebas Neue','Arial Narrow',sans-serif;line-height:.86;letter-spacing:.23em;text-transform:uppercase;text-shadow:0 0 30px rgba(217,180,138,.18)}
+.en-side{position:absolute;right:130px;top:50%;transform:translateY(-50%);display:grid;justify-items:center;gap:12px;color:var(--dim);font:700 16px 'Space Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+.en-side::before{width:1px;height:110px;content:"";background:linear-gradient(180deg,transparent,var(--lns),transparent)}
+.en-bars{display:flex;align-items:end;gap:5px;height:24px}
+.en-bars i{display:block;width:4px;background:var(--gd);opacity:.75;transform-origin:bottom}
+.en-bars i:nth-child(1){height:40%}
+.en-bars i:nth-child(2){height:76%}
+.en-bars i:nth-child(3){height:58%}
+.en-bars i:nth-child(4){height:100%}
+.en-bars i:nth-child(5){height:68%}
+#stage.is-end .pnav{bottom:52px;right:88px}
+#stage.is-end .pnav button{background:rgba(246,242,236,.08);border:1px solid rgba(217,180,138,.45);box-shadow:none;color:#F6F2EC}
+#stage.is-end .pnav button:hover{background:#D9B48A;color:#050B18}
+#stage.is-end #pg{color:#F6F2EC}
+</style></head><body>
+<div id="vp"><div id="stage">
+
+<!-- 1 HERO -->
+<section class="slide hero" aria-label="第 1 頁"><div class="body"><div class="hx-bg" aria-hidden="true">
+  <div class="hx-media"><div class="hx-cam">
+    <video id="hx-vid" autoplay muted loop playsinline preload="auto"><source src="https://i.urusai.cc/5scWt.mp4" type="video/mp4"></video>
+  </div></div>
+  <canvas id="hx-pt" width="1920" height="1080"></canvas>
+  <div class="hx-veil"></div><div class="hx-grain"></div><div class="hx-scan"></div>
+  <div class="hx-sweep a"></div><div class="hx-sweep b"></div><div class="hx-energy"></div><div class="hx-glow"></div>
+</div>
+<div class="hx-vrule" aria-hidden="true"></div>
+<div class="hx-corner tl" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M0 42 L0 0 L42 0" stroke-width="1.5" stroke-dasharray="84" stroke-dashoffset="84"/></svg></div>
+<div class="hx-corner br" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M0 42 L0 0 L42 0" stroke-width="1.5" stroke-dasharray="84" stroke-dashoffset="84"/></svg></div>
+<div class="hx">
+  <nav class="hx-top" aria-label="簡報資訊">
+    <span class="hx-brand">Welfare Committee · Year-End Party</span>
+    <div class="hx-tr"><span class="hx-item">晶宴會館 府中館</span><span class="hx-item">2027.01.22</span><span class="hx-live">第二次籌備會議</span>
+      <button class="hx-vbtn" id="hx-vbtn" type="button" aria-pressed="true" aria-label="暫停背景動態"><svg id="hx-ip" viewBox="0 0 12 12" aria-hidden="true"><rect x="1" y="1" width="3.5" height="10" rx=".8"/><rect x="7.5" y="1" width="3.5" height="10" rx=".8"/></svg><svg id="hx-ipl" viewBox="0 0 12 12" aria-hidden="true" hidden><path d="M2 1.5 L11 6 L2 10.5 Z"/></svg><span>暫停</span></button></div>
+  </nav>
+  <main class="hx-stage">
+    <div class="hx-eye" aria-hidden="true"><i></i><span>Year-End Party · Planning Brief</span><i></i></div>
+    <div class="hx-tb" role="heading" aria-level="1" aria-label="2026 年度尾牙 第二次籌備會議">
+      <div class="hx-g ga" aria-hidden="true">2026 年度尾牙<br>第二次籌備會議</div>
+      <div class="hx-g gb" aria-hidden="true">2026 年度尾牙<br>第二次籌備會議</div>
+      <div class="hx-line"><div class="hx-in">2026 年度尾牙</div></div>
+      <div class="hx-line"><div class="hx-in grad">第二次籌備會議</div></div>
+    </div>
+    <div class="hx-div" aria-hidden="true"></div>
+  </main>
+</div>
+<div class="hx-ticker" aria-hidden="true"><span class="hx-badge">2026</span><div class="hx-tks"><div class="hx-tki">
+<span>高鐵交通<b>◆</b>場地餐飲<b>◆</b>摸彩獎品<b>◆</b>參加獎禮券<b>◆</b>酒水控管<b>◆</b>加碼登記<b>◆</b>12 人分工<b>◆</b>±3% 簽呈條款<b>◆</b>晶宴會館 府中館<b>◆</b></span>
+<span>高鐵交通<b>◆</b>場地餐飲<b>◆</b>摸彩獎品<b>◆</b>參加獎禮券<b>◆</b>酒水控管<b>◆</b>加碼登記<b>◆</b>12 人分工<b>◆</b>±3% 簽呈條款<b>◆</b>晶宴會館 府中館<b>◆</b></span>
+</div></div></div>
+</div></section>
+
+<!-- 2 AGENDA -->
+<style>
+.cover{padding:0}
+.ag{position:absolute;left:140px;top:0;bottom:0;width:860px;display:flex;flex-direction:column;justify-content:center}
+.cv-kick{font-size:var(--meta);letter-spacing:6px;color:var(--brown);font-weight:500;margin-bottom:26px}
+.ag-title{font:110px/1 'Bebas Neue',var(--f);color:var(--navy);letter-spacing:6px;display:flex;align-items:baseline;gap:28px}
+.ag-title span{font:700 40px var(--f);color:var(--brown);letter-spacing:8px}
+.ag-list{list-style:none;margin-top:46px;border-top:2px solid var(--line)}
+.ag-list li{display:flex;align-items:center;gap:36px;padding:24px 8px;border-bottom:2px solid var(--line);cursor:pointer;transition:background .2s,padding .2s;border-radius:6px}
+.ag-list li:hover,.ag-list li:focus-visible{background:var(--tint);padding-left:22px;outline:none}
+.ag-n{font:64px/1 'Bebas Neue',var(--f);color:var(--navy);width:80px}
+.ag-t{font-size:28px;color:var(--grey);display:flex;flex-direction:column}
+.ag-t em{font-style:normal;font-size:38px;font-weight:700;color:#1d1416}
+.cv-right{position:absolute;right:0;top:0;bottom:0;width:860px;background:var(--tint)}
+.cv-disc{position:absolute;width:700px;height:700px;border-radius:50%;background:var(--navy);left:80px;top:190px}
+.cv-ring{position:absolute;width:220px;height:220px;border-radius:50%;background:var(--brown);left:610px;top:770px}
+.cv-photo{position:absolute;left:120px;top:250px;width:640px;height:440px;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(40,10,15,.4);border:10px solid #fff;background:linear-gradient(135deg,#9A2A3A,#4a1018)}
+.cv-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.cv-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 24px;background:linear-gradient(0deg,rgba(20,6,8,.8),transparent);color:#fff;font-size:24px;letter-spacing:2px}
+.cv-photo.noimg::after{content:"晶宴會館 府中館";position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.85);font:700 44px var(--f);letter-spacing:6px}
+.cv-pin{position:absolute;left:96px;top:716px;display:flex;align-items:center;gap:14px;font-size:24px;color:#fff;letter-spacing:1px}
+.cv-pin svg{width:30px;height:30px;color:var(--gold)}
+</style>
+<section class="slide cover" aria-label="第 2 頁">
+<div class="ag">
+  <p class="cv-kick rv">YEAR-END PARTY 2026 · 職工福利委員會</p>
+  <h2 class="ag-title rv">AGENDA<span>簡報議程</span></h2>
+  <ol class="ag-list">
+    <li class="rv" data-go="3"><span class="ag-n">01</span><span class="ag-t"><em>活動概要</em>重點摘要與籌備全貌</span></li>
+    <li class="rv" data-go="6"><span class="ag-n">02</span><span class="ag-t"><em>過往痛點</em>今年重點防範的四件事</span></li>
+    <li class="rv" data-go="7"><span class="ag-n">03</span><span class="ag-t"><em>六大決議</em>交通、時間、預算、摸彩、酒水、簽呈</span></li>
+    <li class="rv" data-go="13"><span class="ag-n">04</span><span class="ag-t"><em>當日分工</em>流程草案與 12 人分組</span></li>
+    <li class="rv" data-go="15"><span class="ag-n">05</span><span class="ag-t"><em>待辦待議</em>追蹤表與下次會議議題</span></li>
+  </ol>
+</div>
+<div class="cv-right" aria-hidden="true"><div class="cv-disc"></div><div class="cv-ring"></div>
+  <figure class="cv-photo"><img src="https://i.urusai.cc/WJfUg.jpg" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><figcaption>尾牙會場・晶宴會館 府中館</figcaption></figure>
+</div>
+</section>
+
+<!-- 3 SUMMARY -->
+<style>
+.stats{display:grid;grid-template-columns:1.2fr 1fr 1.4fr;border-bottom:2px solid var(--line);padding-bottom:44px;margin-bottom:48px}
+.stat{padding-right:40px}.stat+.stat{border-left:2px solid var(--line);padding-left:56px}
+.stat b{font-size:96px;font-weight:900;color:var(--navy);line-height:1;letter-spacing:-1px}
+.stat em{font-style:normal;font-size:var(--h2);color:var(--navy);font-weight:700;margin-left:10px}
+.stat span{display:block;font-size:var(--p);color:var(--grey);margin-top:14px}
+.cols4{display:grid;grid-template-columns:repeat(4,1fr);gap:44px}
+.col .ic{width:72px;height:72px;margin-bottom:22px}.col .ic svg{width:32px;height:32px}
+.col h3{margin-bottom:8px}
+.col p{font-size:30px}
+</style>
+<section class="slide" aria-label="第 3 頁"><header class="hd"><p class="kick rv">01 · SUMMARY</p><h2 class="h1 rv">重點摘要</h2><p class="h2 rv">四區合辦、高鐵集中到板橋，人人有 3,000 元參加獎</p></header><div class="body">
+<div class="stats">
+  <div class="stat rv"><b class="num" data-n="250">250</b><em>人</em><span>台北 70・外地 180</span></div>
+  <div class="stat rv"><b class="num" data-n="25">25</b><em>桌</em><span>每桌 15,000 元</span></div>
+  <div class="stat rv"><b>70–74</b><em>萬</em><span>摸彩獎品預算（公司支出）</span></div>
+</div>
+<div class="cols4">
+  <div class="col rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><h3>日期地點</h3><p>2027/1/22（五）晚餐・板橋府中站旁</p></div>
+  <div class="col rv"><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M12 3v8M8 21l2-3M16 21l-2-3"/></svg></span><h3>高鐵交通</h3><p>代訂桃園、台中、高雄往返板橋</p></div>
+  <div class="col rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span><h3>參加獎</h3><p>新光三越禮券 3,000 元，職福會編列</p></div>
+  <div class="col rv"><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><h3>活動時間</h3><p>18:00 開始，目標 20:30 結束</p></div>
+</div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議</footer></section>
+
+<!-- 4 ROADMAP -->
+<style>
+.rmp{display:flex;flex-direction:column;gap:22px}
+.rmp-top{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.rmp-tabs{display:flex;gap:6px;background:#F4EEEC;border-radius:16px;padding:6px}
+.rmp-tab{appearance:none;border:none;cursor:pointer;font-family:var(--f);font-size:22px;font-weight:700;color:#5b4b4d;background:none;padding:10px 24px;border-radius:12px;transition:.2s}
+.rmp-tab:hover{background:#EBE2E0}
+.rmp-tab.on{color:#fff;background:linear-gradient(135deg,#7B1E2B,#A0303F);box-shadow:0 4px 12px rgba(123,30,43,.3)}
+.rmp-pills{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.rmp-pill{appearance:none;border:none;cursor:pointer;font-family:var(--f);font-size:19px;font-weight:700;color:#fff;padding:9px 18px;border-radius:999px;transition:transform .15s,opacity .2s}
+.rmp-pill:hover{transform:translateY(-2px)}
+.rmp-pill.dim{opacity:.35}
+.rmp-tab:focus-visible,.rmp-pill:focus-visible,.rmp-node:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.rmp-board{position:relative;display:grid;gap:20px;justify-content:center}
+.rmp-line{position:absolute;height:0;border-top:3px dashed #B8AFAE;z-index:1;pointer-events:none;transition:opacity .25s}
+.rmp-board.f .rmp-line{opacity:.3}
+.rmp-col{border-radius:22px;padding:16px 6px 14px;display:flex;flex-direction:column;align-items:center;transition:opacity .25s,transform .25s,box-shadow .25s}
+.rmp-col.dim{opacity:.3}
+.rmp-col.focus{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.rmp-col h4{font-size:25px;font-weight:700;white-space:nowrap;line-height:1.25}
+.rmp-own{font-size:15px;font-weight:700;color:#fff;border-radius:999px;height:26px;line-height:26px;padding:0 12px;margin:6px 0 8px;white-space:nowrap}
+.rmp-node{position:relative;z-index:2;appearance:none;border:none;background:none;cursor:pointer;font-family:var(--f);display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;padding:4px 0 6px}
+.rmp-dot{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;border:4px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.10);transition:transform .2s;color:#fff}
+.rmp-dot svg{width:26px;height:26px}
+.rmp-node:hover .rmp-dot{transform:scale(1.08)}
+.rmp-lab{font-size:20px;color:#3d3133;line-height:1.3;text-align:center;padding:0 4px;white-space:nowrap}
+.rmp-node:first-of-type .rmp-lab{font-weight:700;color:#1d1416}
+.rmp-tip{position:absolute;z-index:20;max-width:420px;background:#2a1a1d;color:#fff;font-size:20px;line-height:1.45;border-radius:12px;padding:12px 16px;pointer-events:none;opacity:0;transition:opacity .15s;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.rmp-tip.on{opacity:1}
+.rmp-hint{font-size:19px;color:var(--grey);text-align:right;margin-top:-6px}
+</style>
+<section class="slide rmslide" aria-label="第 4 頁"><header class="hd"><p class="kick rv">ROADMAP · OVERVIEW</p><h2 class="h1 rv">尾牙籌備全貌 Roadmap</h2><p class="h2 rv">八條工作線：專案管理 → 準備 → 當日執行 → 會後結案</p></header><div class="body"><div class="rmp rv"><div class="rmp-top"><div class="rmp-tabs" role="tablist" aria-label="Roadmap 檢視"></div><div class="rmp-pills" role="toolbar" aria-label="聚焦欄位"></div></div><div class="rmp-board"><div class="rmp-line"></div></div><p class="rmp-hint">點選分頁切換檢視・點色塊聚焦單欄・滑過圓點看說明</p></div>
+<script type="application/json" id="rmpData">{"v":[
+{"name":"籌備路線圖","cols":[
+ {"pill":"專案管理","owner":"Ampere","nodes":[{"i":"flag","l":"1. 專案管理","d":"每兩週籌備會議（12/10、12/24、1/7）滾動追蹤"},{"i":"list","l":"WBS 分工","d":"依去年流程表展開工作分解結構，供會議指派"},{"i":"file","l":"活動簽呈","d":"備註欄加註 ±3% 預算彈性條款"},{"i":"users","l":"12 人分組","d":"12/10 會議指派各組人員"}]},
+ {"pill":"高鐵交通","owner":"Ampere／財務","nodes":[{"i":"train","l":"2. 高鐵交通","d":"代訂桃園、台中、高雄往返板橋，約 180 人"},{"i":"clipboard","l":"需求調查","d":"1 輪調查、僅允許修改 1 次即關閉，12/XX 17:00 截止"},{"i":"calendar","l":"名冊凍結","d":"12/18 凍結名冊後團體訂票"},{"i":"coins","l":"3 天內繳費","d":"依最新虛擬帳號匯款，Ampere 緊盯財務部"}]},
+ {"pill":"場地餐飲","owner":"Ampere","nodes":[{"i":"pin","l":"3. 場地餐飲","d":"晶宴會館 府中館，25 桌（每桌 15,000 元）＋長官桌"},{"i":"users","l":"第 26 桌","d":"與楊總確認 IA 人員 2 位出席及是否開第 26 桌"},{"i":"wine","l":"酒水上限","d":"每桌設上限；可自帶酒水免開瓶費，注意嘔吐清潔費"},{"i":"map","l":"1/21 場勘","d":"Ampere 先行場勘"}]},
+ {"pill":"節目流程","owner":"主持人／音控","nodes":[{"i":"mic","l":"4. 節目流程","d":"已洽談專屬主持人，減輕福委會控場負擔"},{"i":"award","l":"年資表揚","d":"5、10、15、20 年共十餘位，建議壓縮至 20 分鐘"},{"i":"music","l":"簡報音樂","d":"進場、頒獎、抽獎音樂與簡報"},{"i":"clock","l":"準時散會","d":"18:00 開始，目標 20:30 結束"}]},
+ {"pill":"獎品採購","owner":"Ampere","nodes":[{"i":"gift","l":"5. 獎品採購","d":"公司預算 70–74 萬，採購先抓 71–72 萬"},{"i":"store","l":"公開比價","d":"全國電子、燦坤等賣場比價，財務／採購見證"},{"i":"truck","l":"大型獎品","d":"A4 照片或提貨券頒發，供應商免運宅配"},{"i":"box","l":"倉庫點驗","d":"派員至供應商倉庫點驗、貼標拍照"}]},
+ {"pill":"摸彩作業","owner":"獎項登記組","nodes":[{"i":"ticket","l":"6. 摸彩作業","d":"傳統實體摸彩箱，正式 1–3 輪每人限中一次"},{"i":"repeat","l":"長官加碼","d":"全員（含已中獎者）重新投箱"},{"i":"pen","l":"即時登記","d":"專人登記、中獎人簽名，當下不發現金"},{"i":"alert","l":"唱名規則","d":"唱名 3 次未到視同放棄"}]},
+ {"pill":"當日執行","owner":"12 人小組","nodes":[{"i":"users","l":"7. 當日執行","d":"1/22 15:00 工作人員進場布置與測試"},{"i":"clipboard","l":"報到","d":"17:30 報到，以報到表為準並投入摸彩券"},{"i":"camera","l":"攝影錄影","d":"摸彩與加碼全程錄影存證"},{"i":"door","l":"散會回程","d":"20:30 散會，接上板橋 21:00–22:00 高鐵"}]},
+ {"pill":"會後結案","owner":"各區福委／財務","nodes":[{"i":"check","l":"8. 會後結案","d":"加碼款向主管收齊後補發"},{"i":"gift","l":"禮券寄送","d":"1/25–1/29 寄各區辦公室，由各區福委發放簽收"},{"i":"ticket","l":"票根回收","d":"回收去、回程實體票各一張，送財務銷帳"},{"i":"coins","l":"結算核銷","d":"結算金額與簽呈差異控制在 ±3% 內"}]}]},
+{"name":"12 人分工","cols":[
+ {"pill":"場控","owner":"1 人・主席","nodes":[{"i":"flag","l":"場控（主席）","d":"總指揮，掌控時程"},{"i":"wine","l":"酒水窗口","d":"與餐廳確認酒水上限與追加授權"},{"i":"users","l":"溝通加碼","d":"與主持人、長官溝通加碼"},{"i":"coins","l":"結帳","d":"會後與餐廳結帳、核對酒水"}]},
+ {"pill":"攝影","owner":"1 人","nodes":[{"i":"camera","l":"攝影／錄影","d":"測試相機、電量與記憶卡"},{"i":"award","l":"頒獎拍照","d":"年資表揚與得獎合照"},{"i":"ticket","l":"摸彩錄影","d":"每輪摸彩與加碼拆包全程錄影"},{"i":"file","l":"歸檔","d":"照片影片上傳 Teams"}]},
+ {"pill":"音控","owner":"2 人","nodes":[{"i":"music","l":"音控／簡報／點歌","d":"測試投影、麥克風與音樂"},{"i":"file","l":"簡報切換","d":"切換簡報與得獎名單"},{"i":"mic","l":"點歌","d":"登記歡唱名額，每段 2 名"},{"i":"box","l":"收設備","d":"活動後收回設備"}]},
+ {"pill":"獎項登記","owner":"3 人","nodes":[{"i":"pen","l":"獎項登記","d":"準備得獎登記表、簽收單、加碼紅包登記表"},{"i":"list","l":"唱名紀錄","d":"1 人負責唱名紀錄"},{"i":"check","l":"得獎簽收","d":"1 人負責得獎者簽收"},{"i":"coins","l":"加碼專責","d":"1 人專責加碼登記，會後補發"}]},
+ {"pill":"引導","owner":"1 人","nodes":[{"i":"users","l":"引導排隊","d":"熟悉上台動線與拍照位置"},{"i":"repeat","l":"上台引導","d":"依唱名引導得獎者上台"},{"i":"alert","l":"未到回報","d":"唱名 3 次未到即通知登記組"},{"i":"award","l":"合照","d":"引導得獎者就拍照位"}]},
+ {"pill":"報到","owner":"2 人","nodes":[{"i":"clipboard","l":"報到／摸彩券","d":"依區別印製報到表與摸彩券"},{"i":"check","l":"報到勾選","d":"以報到表為準，勾選後投入摸彩券"},{"i":"box","l":"封箱遞箱","d":"報到截止後封箱，抽獎時遞箱"},{"i":"file","l":"出席依據","d":"報到表交總召，作為禮券發放依據"}]},
+ {"pill":"遞獎","owner":"2 人","nodes":[{"i":"gift","l":"遞獎員","d":"依輪次排列獎品、A4 照片與提貨券"},{"i":"award","l":"交付獎品","d":"交給抽獎長官或得獎人"},{"i":"truck","l":"提貨券","d":"大型獎品以提貨券頒發"},{"i":"list","l":"清點","d":"會後清點剩餘獎品"}]}]},
+{"name":"痛點對策","cols":[
+ {"pill":"匯款錯誤","owner":"高鐵繳費","nodes":[{"i":"coins","l":"高鐵匯款錯誤","d":"改車次逾 3 天期限，新虛擬帳號誤匯舊帳戶"},{"i":"alert","l":"風險","d":"重新訂票、財務作業困擾"},{"i":"check","l":"對策","d":"訂票後 3 天內依最新虛擬帳號繳費"},{"i":"users","l":"主責","d":"Ampere 緊盯財務部"}]},
+ {"pill":"重複調查","owner":"需求調查","nodes":[{"i":"clipboard","l":"重複調查耗時","d":"去年高鐵需求調查高達 3 次"},{"i":"alert","l":"風險","d":"行政與同仁負擔加重"},{"i":"check","l":"對策","d":"1 輪調查、僅允許修改 1 次即關閉"},{"i":"users","l":"主責","d":"Ampere"}]},
+ {"pill":"加碼混亂","owner":"摸彩現場","nodes":[{"i":"repeat","l":"現場加碼混亂","d":"捐出或被拱加碼時易漏記、帳目對不起來"},{"i":"alert","l":"風險","d":"中獎者權益與帳目爭議"},{"i":"check","l":"對策","d":"專人即時登記、簽名，會後補發；事前溝通加碼範圍"},{"i":"users","l":"主責","d":"獎項登記組／Ampere"}]},
+ {"pill":"酒水超支","owner":"餐廳","nodes":[{"i":"wine","l":"酒水超支失控","d":"去年未設上限，啤酒無限追加"},{"i":"alert","l":"風險","d":"費用爆表、現場失控"},{"i":"check","l":"對策","d":"事先約定每桌上限，未經窗口同意不得追加"},{"i":"users","l":"主責","d":"場控（主席）"}]},
+ {"pill":"簽呈差異","owner":"IA 查核","nodes":[{"i":"file","l":"簽呈金額差異","d":"IA 嚴格查核簽呈與實際結算差異"},{"i":"alert","l":"風險","d":"超支數十元亦須重跑簽呈"},{"i":"check","l":"對策","d":"簽呈備註統一加註 ±3% 彈性條款"},{"i":"users","l":"主責","d":"全體福委委員"}]}]},
+{"name":"待議事項","cols":[
+ {"pill":"工作分配","owner":"12/10","nodes":[{"i":"users","l":"1. 工作分配","d":"確認 12 人各組名單"},{"i":"clipboard","l":"摸彩券","d":"是否依報到表事先印製"}]},
+ {"pill":"新進資格","owner":"規則","nodes":[{"i":"ticket","l":"2. 新進資格","d":"新進未滿試用期同仁之摸彩資格認定"},{"i":"file","l":"公告","d":"納入摸彩規則公告"}]},
+ {"pill":"隔天回程","owner":"高鐵","nodes":[{"i":"train","l":"3. 隔天回程","d":"1/23（六）回程確切開放時段"},{"i":"clock","l":"18:00–21:00","d":"確認採用或調整"}]},
+ {"pill":"酒水上限","owner":"餐廳","nodes":[{"i":"wine","l":"4. 酒水上限","d":"每桌上限數量與追加授權窗口"},{"i":"alert","l":"自帶酒水","d":"免開瓶費，但須注意嘔吐清潔費"}]},
+ {"pill":"摸彩分輪","owner":"流程","nodes":[{"i":"repeat","l":"5. 摸彩分輪","d":"建議 3 輪＋長官加碼"},{"i":"gift","l":"抽紅包定品項","d":"同價位多品項由中獎人抽紅包決定"}]},
+ {"pill":"年資表揚","owner":"流程","nodes":[{"i":"award","l":"6. 年資表揚","d":"去年 13 位約 10 分鐘完成"},{"i":"clock","l":"壓縮時間","d":"建議由 25–30 分鐘壓縮至 20 分鐘"}]}]}],
+"C":["#7B1E2B","#A87420","#2F6F6A","#5B4FA0","#C2410C","#1F5F99","#8A3A6B","#6B6B3A"],
+"T":["#F8EDEE","#FBF3E4","#E8F3F1","#EFEDF8","#FCEEE6","#E8F0F8","#F6ECF2","#F2F2E8"]}</script></div><footer class="ft">2026 年度尾牙｜第二次籌備會議</footer></section>
+
+<!-- 5 BASICS -->
+<style>
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.grid6 .card{padding:36px 40px;display:flex;gap:26px;align-items:flex-start}
+.grid6 .ic{width:72px;height:72px}.grid6 .ic svg{width:32px;height:32px}
+.grid6 h3{font-size:36px;margin-bottom:6px}
+.grid6 p{font-size:28px;line-height:1.5}
+</style>
+<section class="slide" aria-label="第 5 頁"><header class="hd"><p class="kick rv">01 · BASICS</p><h2 class="h1 rv">活動基本規劃</h2><p class="h2 rv">四地合辦，外地同仁搭高鐵到板橋再轉捷運到府中</p></header><div class="body">
+<div class="grid6">
+  <div class="card rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><h3>日期地點</h3><p>2027/1/22（五）晚餐<br>晶宴會館 府中館</p></div></div>
+  <div class="card rv"><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><h3>規模桌數</h3><p>約 250 人（台北 70、外地 180）<br>25 桌＋長官／預備桌 1 桌</p></div></div>
+  <div class="card rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65l-3.7-4.6A1 1 0 0 0 17.5 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span><div><h3>不派接駁車</h3><p>楊總考量交通風險<br>高鐵板橋 → 捷運府中步行</p></div></div>
+  <div class="card rv"><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg></span><div><h3>專屬主持人</h3><p>已洽談完成<br>減輕福委會控場負擔</p></div></div>
+  <div class="card rv"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><div><h3>暫不投保</h3><p>高鐵票已含保險<br>視預算餘額再評估</p></div></div>
+  <div class="card rv"><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18M7 6h1v4"/></svg></span><div><h3>預算分流</h3><p>獎品 70–74 萬由公司支出<br>禮券由職福會另行編列</p></div></div>
+</div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議</footer></section>
+
+<!-- 6 PAIN -->
+<style>
+.list3{display:flex;flex-direction:column}
+.lrow{display:grid;grid-template-columns:120px 340px 1fr 300px;align-items:center;gap:32px;padding:32px 0;border-bottom:2px solid var(--line)}
+.lrow:first-child{border-top:2px solid var(--line)}
+.lnum{font:80px/1 'Bebas Neue',var(--f);color:var(--navy)}
+.lrow h3{color:var(--navy)}
+.lrow p{font-size:30px}
+.fix{font-size:26px;color:var(--green);font-weight:700;display:flex;gap:10px;align-items:flex-start}
+.fix svg{width:28px;height:28px;flex:none;margin-top:4px}
+</style>
+<section class="slide" aria-label="第 6 頁"><header class="hd"><p class="kick rv">02 · PAIN POINTS</p><h2 class="h1 rv">過往痛點回顧</h2><p class="h2 rv">今年重點防範：每一項都已有對應的控制點</p></header><div class="body"><div class="list3">
+  <div class="lrow rv"><span class="lnum">01</span><h3>高鐵匯款錯誤</h3><p>改車次超過 3 天繳費期限，重訂產生新虛擬帳號，財務誤匯舊帳戶</p><span class="fix"><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>3 天內依最新帳號繳費</span></div>
+  <div class="lrow rv"><span class="lnum">02</span><h3>重複調查耗時</h3><p>去年高鐵需求調查高達 3 次，增加行政與同仁負擔</p><span class="fix"><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>1 輪調查＋修改 1 次</span></div>
+  <div class="lrow rv"><span class="lnum">03</span><h3>現場加碼混亂</h3><p>主管捐出獎品或被拱加碼拆包，現場吵雜易漏記、帳目對不起來</p><span class="fix"><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>專人登記、簽名、會後補發</span></div>
+  <div class="lrow rv"><span class="lnum">04</span><h3>酒水超支失控</h3><p>去年台中場未與餐廳設定上限，啤酒無限追加、費用爆表</p><span class="fix"><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>每桌上限＋指定窗口</span></div>
+</div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議</footer></section>
+
+<!-- 7 TRAIN -->
+<style>
+.tasks{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.task{position:relative;background:var(--tint);border-radius:28px;padding:50px 60px;overflow:hidden;min-height:560px}
+.task.sand{background:var(--sand)}
+.ghost{position:absolute;right:40px;top:0;font:220px/1 'Bebas Neue',var(--f);color:rgba(123,30,43,.07)}
+.task.sand .ghost{color:rgba(168,116,32,.1)}
+.t-k{color:var(--grey);font-size:26px;margin-top:26px;letter-spacing:2px}
+.task h3{margin:6px 0 20px}
+.task ul{padding-left:40px}.task li{margin:8px 0;font-size:31px}
+.task li b{color:var(--navy)}
+</style>
+<section class="slide" aria-label="第 7 頁"><header class="hd"><p class="kick rv">03 · DECISION 1</p><h2 class="h1 rv">議題一：高鐵交通與調查規範</h2><p class="h2 rv">只代訂外地往返板橋，調查一輪定案</p></header><div class="body"><div class="tasks">
+  <div class="task rv"><span class="ghost">GO</span><span class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M12 3v8M8 21l2-3M16 21l-2-3"/></svg></span><p class="t-k">代訂與調查</p><h3>去程・調查・繳費</h3>
+    <ul><li>代訂桃園、台中、高雄 ↔ <b>板橋站</b>，約 180 人</li><li>台北同仁自行前往；自行開車交通費自付</li><li>1 輪調查、修改 1 次即關閉，<b>12/XX 17:00</b> 截止</li><li><b>12/18</b> 名冊凍結，<b>3 天內</b>依最新帳號繳費</li></ul></div>
+  <div class="task sand rv"><span class="ghost">BACK</span><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg></span><p class="t-k">回程與核銷</p><h3>回程・票根</h3>
+    <ul><li>1/22（五）當晚或 1/23（六）隔天返回</li><li>週六限定時段，暫定 <b>18:00–21:00</b></li><li>錯過班次請自行改搭自由座</li><li>發票簽收；去回程票根各一張回收送財務銷帳</li></ul></div>
+</div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議</footer></section>
+
+<!-- 8 RUNDOWN -->
+<style>
+.tl{display:flex;flex-direction:column;gap:34px}
+.tl-bar{display:flex;height:64px;border-radius:14px;overflow:hidden;box-shadow:0 8px 20px rgba(123,30,43,.12)}
+.tl-bar i{display:block;height:100%;transform-origin:left;border-right:2px solid #fff}
+.tl-bar i:last-child{border-right:0}
+.tl-ax{display:flex;justify-content:space-between;font-size:22px;color:var(--grey);font-variant-numeric:tabular-nums;margin-top:-22px}
+.tl-key{display:flex;gap:34px;font-size:24px;color:#3d3133}
+.tl-key span{display:flex;align-items:center;gap:10px}
+.tl-key s{width:22px;height:22px;border-radius:6px;display:block}
+.tl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 28px}
+.tl-it{display:grid;grid-template-columns:118px 1fr;align-items:baseline;gap:10px;padding:14px 0;border-top:2px solid var(--line)}
+.tl-it b{font-size:28px;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tl-it span{font-size:26px;line-height:1.35;color:#1d1416}
+.c-adm{background:#B8AFAE}.c-cer{background:var(--navy)}.c-draw{background:var(--brown)}.c-eat{background:#2F6F6A}
+</style>
+<section class="slide" aria-label="第 8 頁"><header class="hd"><p class="kick rv">03 · DECISION 2</p><h2 class="h1 rv">議題二：活動時間與流程（草案）</h2><p class="h2 rv">18:00 開始、20:30 結束；21:00 後餐廳加收費用</p></header><div class="body"><div class="tl">
+  <div class="tl-bar rv" id="tlbar" role="img" aria-label="17:30 至 20:30 流程時間軸"></div>
+  <div class="tl-ax rv"><span>17:30</span><span>18:00</span><span>18:30</span><span>19:00</span><span>19:30</span><span>20:00</span><span>20:30</span></div>
+  <div class="tl-key rv"><span><s class="c-adm"></s>報到・散會</span><span><s class="c-cer"></s>典禮與致詞</span><span><s class="c-eat"></s>用餐歡唱</span><span><s class="c-draw"></s>摸彩與加碼</span></div>
+  <div class="tl-grid" id="tlgrid"></div>
+</div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議・工作人員 15:00 進場布置測試</footer></section>
+
+<!-- 9 BUDGET -->
+<style>
+.bud{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:stretch}
+.src{display:flex;flex-direction:column;gap:28px}
+.src .card{padding:38px 44px}
+.src b{display:block;font-size:84px;font-weight:900;color:var(--navy);line-height:1;letter-spacing:-1px}
+.src b small{font-size:36px;margin-left:8px}
+.src .card.sand{background:var(--sand)}.src .card.sand b{color:var(--brown)}
+.src p{font-size:28px;margin-top:10px}
+.src h3{font-size:32px;margin-bottom:12px}
+.bars{display:flex;flex-direction:column;gap:22px;justify-content:center}
+.bars-t{font-size:28px;font-weight:700;color:#1d1416;margin-bottom:6px}
+.brow{display:grid;grid-template-columns:250px 1fr;align-items:center;gap:22px}
+.blab{font-size:26px;color:#3d3133;line-height:1.25}
+.blab small{display:block;font-size:20px;color:var(--grey)}
+.btrack{position:relative;height:56px;display:flex;align-items:center}
+.bar{height:100%;border-radius:10px;background:var(--navy);transform-origin:left}
+.bar.b2{background:#9A2A3A}.bar.b3{background:var(--brown)}.bar.b4{background:#C99A45}
+.bval{margin-left:16px;font-size:28px;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+.btot{margin-top:10px;padding-top:20px;border-top:2px solid var(--line);font-size:28px;color:#3d3133}
+.btot b{color:var(--red);font-size:34px}
+</style>
+<section class="slide" aria-label="第 9 頁"><header class="hd"><p class="kick rv">03 · DECISION 3</p><h2 class="h1 rv">議題三：預算、參加獎與摸彩獎品</h2><p class="h2 rv">兩筆預算來源不同，所以摸彩改為少份數、高單價</p></header><div class="body"><div class="bud">
+  <div class="src">
+    <div class="card rv"><h3>摸彩獎品・公司支出</h3><b>70–74<small>萬</small></b><p>採購先抓 71–72 萬預留緩衝；頭獎 6–7 萬以上</p></div>
+    <div class="card sand rv"><h3>參加獎・職福會編列</h3><b>3,000<small>元／人</small></b><p>新光三越禮券；當天不發，1/25–29 寄各區簽收</p></div>
+  </div>
+  <div class="bars" role="img" aria-label="報價各輪參考金額">
+    <p class="bars-t rv">報價 41 份・依價位帶分輪（參考價，元）</p>
+    <div class="brow"><span class="blab">第一輪・普獎<small>15 份・≦7,900</small></span><div class="btrack"><div class="bar" style="width:40.4%"></div><span class="bval">91,950</span></div></div>
+    <div class="brow"><span class="blab">第二輪・貳獎<small>14 份・12,900–15,900</small></span><div class="btrack"><div class="bar b2" style="width:90.5%"></div><span class="bval">205,960</span></div></div>
+    <div class="brow"><span class="blab">第三輪・大獎<small>8 份・20,900–29,900</small></span><div class="btrack"><div class="bar b3" style="width:90.1%"></div><span class="bval">205,178</span></div></div>
+    <div class="brow"><span class="blab">四獎至頭獎<small>4 份・頭獎 74,900</small></span><div class="btrack"><div class="bar b4" style="width:100%"></div><span class="bval">227,600</span></div></div>
+    <p class="btot rv">合計 <b>730,688</b> 元，高於 71–72 萬目標，需依通路價議價</p>
+  </div>
+</div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議・不採購旅遊券、機票、住宿券</footer></section>
+
+<!-- 10 PRIZE LIST -->
+<style>
+.pz{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;align-items:start}
+.pz-g{display:flex;align-items:baseline;gap:16px;margin:0;padding-bottom:6px;border-bottom:3px solid var(--navy)}
+.pz-g+.pz-r{border-top:none}
+.pz-col>.pz-g:not(:first-child){margin-top:20px}
+.pz-g b{font-size:25px;color:var(--navy)}
+.pz-g span{font-size:20px;color:var(--grey)}
+.pz-g em{margin-left:auto;font-style:normal;font-size:22px;font-weight:700;color:var(--brown);font-variant-numeric:tabular-nums}
+.pz-r{display:grid;grid-template-columns:40px 1fr 54px 100px;align-items:center;gap:12px;height:41px;border-bottom:1px solid var(--line)}
+.pz-k{font:26px/1 'Bebas Neue',var(--f);color:var(--grey)}
+.pz-n{font-size:21px;font-weight:700;color:#1d1416;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pz-n small{font-size:15px;font-weight:400;color:var(--grey);margin-left:10px}
+.pz-q{font-size:21px;color:var(--navy);font-weight:700;text-align:center}
+.pz-p{font-size:21px;text-align:right;font-variant-numeric:tabular-nums;color:#3d3133}
+.pz-t{display:inline-block;font-size:16px;font-weight:700;color:#fff;background:var(--brown);border-radius:999px;padding:1px 10px;margin-right:8px;vertical-align:3px}
+.pz-sum{margin-top:18px;display:flex;justify-content:flex-end;gap:36px;font-size:24px;color:#3d3133}
+.pz-sum b{color:var(--navy);font-size:30px;font-variant-numeric:tabular-nums}
+</style>
+<section class="slide" aria-label="第 10 頁"><header class="hd" style="margin-bottom:26px"><p class="kick rv">03 · PRIZE LIST</p><h2 class="h1 rv">摸彩獎項名單（報價版 V1）</h2><p class="h2 rv">24 品項、41 份，參考價合計 730,688 元，依價位帶分成三輪</p></header><div class="body" style="justify-content:flex-start"><div class="pz" id="pz"></div></div>
+<script type="application/json" id="pzData">[[1, "iPhone Duo 256G", 1, 74900], [2, "SAMSUNG Galaxy Z Fold8 256G", 1, 59900], [3, "iPhone 18 Pro Max 256G", 1, 49900], [4, "MacBook Air 13吋 M5｜16GB RAM／512GB SSD｜Mac17,3", 1, 42900], [5, "Dyson V12s Submarine 乾溼全能洗地吸塵器（新）｜SV46V12SSUBMARINE(NEW)", 1, 29900], [6, "Panasonic 廚餘機｜MS-N53", 1, 29900], [7, "PS5 Pro", 1, 27478], [8, "iPad mini A20 Pro｜256GB Wi-Fi 標準玻璃", 1, 26400], [9, "iPad Air 11吋 M4｜128GB Wi-Fi｜A3459", 1, 24900], [10, "MacBook Neo 256GB", 1, 23900], [11, "HITACHI 超變頻高效型除濕機｜RD-340VJ", 1, 21800], [12, "LG NeoChef 智慧變頻蒸烘烤微波爐｜39L／MJ3965BCP", 1, 20900], [13, "Samsung Galaxy Tab S10 FE｜10.9吋 128GB Wi-Fi 流星銀｜SM-X520NZSABRI", 2, 15900], [14, "Nintendo Switch 2", 2, 15880], [15, "iPad A16 128GB", 2, 14900], [16, "伊萊克斯（毛寵心淨）空氣清淨機｜EP53-45SWA", 2, 14900], [17, "Dyson 吹風機 HD16｜DYSONHD16CEPK/ROSEGD", 2, 14600], [18, "Apple Watch Series 12｜42mm GPS 鋁金屬｜A3581", 2, 13900], [19, "Samsung Galaxy Watch9｜40mm 藍牙 星石灰 32GB｜SM-L340NZKABRI", 2, 12900], [20, "Apple Watch SE 3｜40mm GPS｜A3324", 3, 7900], [21, "Samsung Galaxy Buds3 Pro", 3, 7490], [22, "Marshall Emberton III 藍牙喇叭－｜MSEMBERTONIIIVBK", 3, 6290], [23, "AirPods 5 無線充電盒版", 3, 5190], [24, "Panasonic 旗艦型超音波沖牙機（黑）｜EW-DJ86-K", 3, 3780]]</script>
+<footer class="ft">資料來源：尾牙抽獎獎品_報價版V1_20261208・單價為 12/02 查詢參考價，待賣場正式報價</footer></section>
+
+<!-- 10 DRAW -->
+<style>
+.contract{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:stretch}
+.quote{position:relative;background:var(--navy);border-radius:28px;padding:60px 64px 52px;color:#fff;overflow:hidden}
+.quote .qm{position:absolute;right:40px;top:-70px;font-size:320px;color:rgba(255,255,255,.08);font-weight:900;line-height:1}
+.q-lab{color:var(--gold);font-size:var(--h2);font-weight:700;margin-bottom:24px}
+.q-rules{list-style:none;display:flex;flex-direction:column;gap:22px}
+.q-rules li{color:#fff;font-size:32px;line-height:1.45;display:grid;grid-template-columns:200px 1fr;gap:20px}
+.q-rules li b{color:var(--gold);font-weight:700}
+.pts{display:flex;flex-direction:column;gap:28px;justify-content:center}
+.pts .card{padding:34px 42px}
+.pts h3{font-size:34px;margin-bottom:8px}
+.pts p{font-size:28px}
+</style>
+<section class="slide" aria-label="第 11 頁"><header class="hd"><p class="kick rv">03 · DECISION 4</p><h2 class="h1 rv">議題四：摸彩方式與現場加碼</h2><p class="h2 rv">維持實體摸彩箱：250 人用電子轉盤看不到名字、少了期待感</p></header><div class="body"><div class="contract">
+  <div class="quote rv"><span class="qm" aria-hidden="true">“</span><p class="q-lab">抽獎規則</p>
+    <ul class="q-rules"><li><b>正式 1–3 輪</b><span>每人限中一次</span></li><li><b>長官加碼</b><span>全員（含已中獎者）重新投箱一起抽</span></li><li><b>唱名未到</b><span>唱名 3 次未到視同放棄</span></li></ul></div>
+  <div class="pts">
+    <div class="card rv"><h3>事前溝通</h3><p>與楊總及高階主管先談好預期加碼範圍，避免現場過度起鬨</p></div>
+    <div class="card rv"><h3>即時登記・會後補發</h3><p>專人登記、中獎人在紅包袋或簽收單簽名；當下不發現金，向主管收齊後補發</p></div>
+  </div>
+</div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議・沿用高雄場模式</footer></section>
+
+<!-- 11 WINE + CLAUSE -->
+<style>
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:stretch}
+.rules .card{display:flex;flex-direction:column;gap:18px;padding:50px 56px}
+.big b{display:block;font-size:150px;font-weight:900;color:var(--navy);line-height:1;letter-spacing:-3px}
+.clause{background:#fff;border-radius:18px;padding:26px 30px;font-size:30px;line-height:1.55;color:#1d1416;border:2px dashed var(--gold)}
+.wine-list{list-style:none;display:flex;flex-direction:column;gap:16px}
+.wine-list li{font-size:30px;display:grid;grid-template-columns:44px 1fr;gap:12px}
+.wine-list svg{width:34px;height:34px;color:var(--brown);margin-top:6px}
+.note{font-size:24px;color:var(--grey);margin-top:auto}
+</style>
+<section class="slide" aria-label="第 12 頁"><header class="hd"><p class="kick rv">03 · DECISION 5 &amp; 6</p><h2 class="h1 rv">議題五、六：酒水控管與簽呈條款</h2><p class="h2 rv">一個管現場花費，一個管事後核銷</p></header><div class="body"><div class="rules">
+  <div class="card sandc rv" style="background:var(--sand)"><h3>酒水控管</h3>
+    <ul class="wine-list">
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M8 22h8M7 10h10M12 15v7M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg><span>事先約定每桌上限（例：2 瓶紅酒、限量啤酒）</span></li>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>未經福委會指定窗口同意，餐廳不得受理追加</span></li>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span>府中館回覆：可自帶酒水，不收開瓶費</span></li>
+    </ul>
+    <p class="note">提醒：自帶酒水須小心嘔吐清潔費</p></div>
+  <div class="card big rv"><h3>簽呈預算彈性條款</h3><b>±3%</b>
+    <p class="clause">「結算金額在正負 3% 範圍內，且不超過總年度預算時，得直接決行。」</p>
+    <p class="note">IA 嚴格查核簽呈與結算差異，超支數十元亦須重跑簽呈；範本已上傳 Teams</p></div>
+</div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議</footer></section>
+
+<!-- 12 STAFF -->
+<style>
+.staff{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.sc{background:var(--tint);border-radius:24px;padding:30px 32px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+.sc.alt{background:var(--sand)}
+.sc.sc-gif{background:#fff;padding:0;border:2px solid var(--line)}
+.sc-gif img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.sc .n{position:absolute;right:24px;top:8px;font:120px/1 'Bebas Neue',var(--f);color:rgba(123,30,43,.1)}
+.sc h3{font-size:32px;color:var(--navy)}
+.sc p{font-size:25px;line-height:1.45}
+.sc .ic{width:62px;height:62px}.sc .ic svg{width:28px;height:28px}
+.split{margin-top:34px;display:flex;align-items:center;gap:26px}
+.split-bar{flex:1;height:30px;border-radius:15px;overflow:hidden;display:flex}
+.split-bar span{display:block;height:100%;transform-origin:left;border-right:3px solid #fff}
+.split p{font-size:28px;white-space:nowrap}
+.split b{font-size:40px;color:var(--navy)}
+</style>
+<section class="slide" aria-label="第 13 頁"><header class="hd"><p class="kick rv">04 · STAFFING</p><h2 class="h1 rv">尾牙當日 12 人工作分配（草案）</h2><p class="h2 rv">人員名單於 12/10 會議指派；工作人員 15:00 前抵板橋</p></header><div class="body">
+<div class="staff">
+  <div class="sc rv"><span class="n">1</span><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7"/></svg></span><h3>場控（主席）</h3><p>掌控時程；與餐廳確認酒水、會後結帳</p></div>
+  <div class="sc alt rv"><span class="n">1</span><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></svg></span><h3>攝影／摸彩錄影</h3><p>頒獎拍照；摸彩與加碼全程錄影存證</p></div>
+  <div class="sc rv"><span class="n">2</span><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><h3>音控／簡報／點歌</h3><p>投影、麥克風、音樂；登記歡唱名額</p></div>
+  <div class="sc alt rv"><span class="n">3</span><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span><h3>獎項登記</h3><p>唱名紀錄、得獎簽收，1 人專責加碼登記</p></div>
+  <div class="sc alt rv"><span class="n">1</span><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg></span><h3>引導得獎者排隊</h3><p>依唱名引導上台；3 次未到即回報</p></div>
+  <div class="sc rv"><span class="n">2</span><span class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></svg></span><h3>報到＋摸彩券／遞箱</h3><p>以報到表為準，投券、封箱、遞箱</p></div>
+  <div class="sc alt rv"><span class="n">2</span><span class="ic brown"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/></svg></span><h3>遞獎員</h3><p>依輪次排列獎品、A4 照片與提貨券</p></div>
+  <div class="sc sc-gif rv"><img src="https://i.urusai.cc/qEfJh.gif" alt="" referrerpolicy="no-referrer" onerror="this.remove()"></div>
+</div>
+<div class="split rv"><p><b>12</b> 人</p><div class="split-bar" aria-hidden="true"><span style="width:8.33%;background:#7B1E2B"></span><span style="width:8.33%;background:#9A2A3A"></span><span style="width:16.67%;background:#A87420"></span><span style="width:25%;background:#C99A45"></span><span style="width:8.33%;background:#2F6F6A"></span><span style="width:16.67%;background:#5B4FA0"></span><span style="width:16.67%;background:#1F5F99"></span></div><p>登記組 3 人最多</p></div>
+</div><footer class="ft">2026 年度尾牙｜第二次籌備會議</footer></section>
+
+<!-- 13 ACTIONS -->
+<style>
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.act{display:grid;grid-template-columns:64px 1fr 196px 56px;align-items:center;gap:18px;padding:17px 0;border-bottom:2px solid var(--line)}
+.act:nth-child(-n+2){border-top:2px solid var(--line)}
+.act .k{font:44px/1 'Bebas Neue',var(--f);color:var(--navy)}
+.act p{font-size:25px;line-height:1.35}
+.act .w{font-size:21px;color:var(--grey);line-height:1.3}
+.st{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:26px;font-weight:700;color:#fff;background:#C9C1C0}
+.st.done{background:var(--green)}.st.doing{background:var(--brown)}
+.legend{display:flex;gap:30px;margin-top:22px;font-size:22px;color:var(--grey)}
+.legend span{display:flex;align-items:center;gap:10px}.legend .st{width:30px;height:30px;font-size:16px}
+</style>
+<section class="slide" aria-label="第 14 頁"><header class="hd" style="margin-bottom:34px"><p class="kick rv">05 · ACTION ITEMS</p><h2 class="h1 rv">待辦事項追蹤表</h2><p class="h2 rv">12 項：已完成 2、進行中 2，多數須在 12/10 會議前完成</p></header><div class="body"><div class="acts" id="acts"></div>
+<div class="legend rv"><span><i class="st done">✓</i>已完成</span><span><i class="st doing">→</i>進行中</span><span><i class="st">—</i>未開始</span></div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議</footer></section>
+
+<!-- 14 PENDING -->
+<style>
+.pend{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.pend .card{padding:36px 40px;display:flex;flex-direction:column;gap:12px;min-height:300px}
+.pend .pn{font:72px/1 'Bebas Neue',var(--f);color:rgba(123,30,43,.25)}
+.pend h3{font-size:34px;color:var(--navy)}
+.pend p{font-size:27px}
+</style>
+<section class="slide" aria-label="第 15 頁"><header class="hd"><p class="kick rv">05 · NEXT MEETING</p><h2 class="h1 rv">討論／確認事項</h2><p class="h2 rv">12/10（四）14:00 第二次籌備會議</p></header><div class="body"><div class="pend">
+  <div class="card rv"><span class="pn">01</span><h3>當日工作分配</h3><p>確認 12 人各組名單；摸彩券是否依報到表事先印製</p></div>
+  <div class="card rv"><span class="pn">02</span><h3>新進同仁資格</h3><p>未滿試用期同仁的摸彩資格認定</p></div>
+  <div class="card rv"><span class="pn">03</span><h3>隔天回程時段</h3><p>1/23（六）高鐵開放時段：採 18:00–21:00 或調整</p></div>
+  <div class="card rv"><span class="pn">04</span><h3>酒水上限</h3><p>每桌上限數量與追加授權窗口</p></div>
+  <div class="card rv"><span class="pn">05</span><h3>摸彩分輪</h3><p>建議 3 輪＋長官加碼</p></div>
+  <div class="card rv"><span class="pn">06</span><h3>年資表揚時間</h3><p>去年 13 位約 10 分鐘；建議由 25–30 分鐘壓縮至 20 分鐘</p></div>
+</div></div><footer class="ft">2026 年度尾牙｜第二次籌備會議</footer></section>
+
+<!-- 15 END -->
+<section class="slide endpg" aria-label="第 16 頁"><div class="body"><canvas id="end-field" width="1920" height="1080" aria-hidden="true"></canvas>
+<div class="en-stars" aria-hidden="true"></div><div class="en-scan" aria-hidden="true"></div><div class="en-vig" aria-hidden="true"></div><div class="en-frame" aria-hidden="true"></div>
+<div class="en-main">
+  <header class="en-top" aria-hidden="true"><div class="en-brand"><strong>END</strong><i></i><span>福委會 · 2026.12</span></div><div class="en-coords"><span>Year-End Party 2026</span><span>晶宴會館 府中館</span></div></header>
+  <section class="en-hero" aria-labelledby="en-title">
+    <p class="en-rule">Final · Questions &amp; Discussion</p>
+    <h1 id="en-title" class="en-h1" aria-label="感謝聆聽"><span class="en-ch" aria-hidden="true">感</span><span class="en-ch" aria-hidden="true">謝</span><span class="en-ch" aria-hidden="true">聆</span><span class="en-ch" aria-hidden="true">聽</span></h1>
+    <div class="en-dither" aria-hidden="true"></div>
+    <p class="en-en" lang="en">Thank You</p>
+  </section>
+  <aside class="en-side" aria-hidden="true"><span>Q &amp; A</span><div class="en-bars"><i></i><i></i><i></i><i></i><i></i></div><span>Discussion</span></aside>
+  <footer class="en-bot" aria-hidden="true"><span>2026 年度尾牙｜第二次籌備會議・下次會議 12/10（四）14:00</span></footer>
+</div>
+<div class="en-noise" aria-hidden="true"></div>
+</div></section>
+
+<nav class="pnav" aria-label="換頁"><button id="prev" aria-label="上一頁"><svg class="i" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button><span id="pg">01 / 16</span><button id="next" aria-label="下一頁"><svg class="i" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button></nav>
+</div></div>
+<div class="tools"><button id="full" title="全螢幕（F）"><svg class="i" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button><button id="edit" title="編輯文字（E）"><svg class="i" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>編輯</span></button><button id="save" title="下載修改後的 HTML"><svg class="i" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg><span>儲存</span></button></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="rotate-hint" id="rotHint" role="note">橫放裝置可獲得最佳瀏覽<button type="button" aria-label="關閉提示">知道了</button></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+/* icons for roadmap */
+window.__IC=(()=>{const P={
+flag:'<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7"/>',
+list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
+file:'<path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5Z"/><path d="M14 2v6h6M16 13H8M16 17H8"/>',
+users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+train:'<rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M12 3v8M8 21l2-3M16 21l-2-3"/>',
+clipboard:'<rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/>',
+calendar:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+coins:'<circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18M7 6h1v4"/>',
+pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+wine:'<path d="M8 22h8M7 10h10M12 15v7M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/>',
+map:'<path d="M9 3 3 6v15l6-3 6 3 6-3V3l-6 3-6-3zM9 3v15M15 6v15"/>',
+mic:'<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/>',
+award:'<circle cx="12" cy="8" r="6"/><path d="M15.5 12.9 17 22l-5-3-5 3 1.5-9.1"/>',
+music:'<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+gift:'<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
+store:'<path d="M3 9l1.5-5h15L21 9M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 13v8h14v-8"/>',
+truck:'<path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65l-3.7-4.6A1 1 0 0 0 17.5 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/>',
+box:'<path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/>',
+ticket:'<path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/>',
+repeat:'<path d="m17 2 4 4-4 4M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4 4-4M21 13v1a4 4 0 0 1-4 4H3"/>',
+pen:'<path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
+alert:'<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4M12 17h.01"/>',
+camera:'<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/>',
+door:'<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
+check:'<path d="M20 6 9 17l-5-5"/>'};
+const o={};for(const k in P)o[k]='<svg class="i" viewBox="0 0 24 24">'+P[k]+'</svg>';return o;})();
+
+/* rundown data */
+(()=>{const R=[['17:30','17:55','報到簽名、摸彩券投箱','c-adm'],['18:00','18:05','主持人開場','c-cer'],['18:05','18:15','長官致詞（上前菜）','c-cer'],['18:15','18:35','頒發年資獎','c-cer'],['18:35','18:50','用餐交流＋歡唱','c-eat'],['18:50','19:05','第一輪摸彩 15 名','c-draw'],['19:05','19:25','第二輪摸彩 14 名','c-draw'],['19:25','19:35','員工歡唱','c-eat'],['19:35','19:50','第三輪：大獎→頭獎','c-draw'],['19:50','20:10','長官加碼','c-draw'],['20:10','20:20','福委謝幕・大合照','c-cer'],['20:20','20:30','散會、回程引導','c-adm']];
+const m=t=>{const[h,mm]=t.split(':').map(Number);return h*60+mm};const S=m('17:30'),T=180;
+const bar=document.getElementById('tlbar');let last=S;let html='';
+R.forEach(r=>{const a=m(r[0]),b=m(r[1]);if(a>last)html+=`<i style="width:${(a-last)/T*100}%;background:#EFE8E6"></i>`;html+=`<i class="${r[3]}" style="width:${(b-a)/T*100}%" title="${r[0]}–${r[1]} ${r[2]}"></i>`;last=b;});
+bar.innerHTML=html;
+document.getElementById('tlgrid').innerHTML=R.map(r=>`<div class="tl-it rv"><b>${r[0]}</b><span>${r[2]}</span></div>`).join('');
+/* actions */
+const A=[['1','索取去年 Rundown 與高鐵問卷範本，上傳 Teams','Misa・12/10 前','doing'],['2','依去年 Rundown 展開 WBS 與任務清單','Ampere・12/10 前','done'],['3','統一全區高鐵需求調查表單並正式發出','Ampere・12/XX 17:00','todo'],['4','確認 IA 2 位出席及是否開第 26 桌','Ampere・12/10 前','todo'],['5','賣場比價及大型家電免運宅配條件','Ampere・12 月','doing'],['6','預約 12/10 14:00 會議室與線上連結','Ampere・儘速','todo'],['7','福委群組持續補充獎品許願清單','全體福委・12/10 前','todo'],['8','簽呈統一加註 ±3% 彈性條款','全體福委・即日起','todo'],['9','指派各組人員、確認工作人員車次','Ampere・12/10 會議','todo'],['10','確認禮券與摸彩獎品預算來源','Ampere・已確認','done'],['11','依通路價議價，壓回 71–72 萬目標','Ampere・12 月','todo'],['12','確認抽獎長官名單、事前溝通加碼範圍','Ampere・1/7 前','todo']];
+const sym={done:'✓',doing:'→',todo:'—'};
+document.getElementById('acts').innerHTML=A.map(a=>`<div class="act rv"><span class="k">${a[0].padStart(2,'0')}</span><p>${a[1]}</p><span class="w">${a[2]}</span><i class="st ${a[3]}" aria-label="${a[3]==='done'?'已完成':a[3]==='doing'?'進行中':'未開始'}">${sym[a[3]]}</i></div>`).join('');
+})();
+
+/* prize list */
+(()=>{const D=JSON.parse(document.getElementById('pzData').textContent);
+const G=[[0,4,'第三輪（下）','四獎 → 頭獎'],[4,12,'第三輪（上）','大獎・各 1 份'],[12,19,'第二輪','貳獎・各 2 份'],[19,24,'第一輪','普獎・各 3 份']];
+const T=['頭獎','二獎','三獎','四獎'];
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const grp=([a,b,t,sub])=>{const it=D.slice(a,b),sum=it.reduce((x,r)=>x+r[2]*r[3],0),q=it.reduce((x,r)=>x+r[2],0);
+ return `<div class="pz-g rv"><b>${t}</b><span>${sub}・${q} 份</span><em>${sum.toLocaleString('en-US')}</em></div>`+it.map((r,k)=>{const [m,...sp]=r[1].replace(/－(?=｜|$)/,'').split('｜');
+ return `<div class="pz-r rv"><span class="pz-k">${String(r[0]).padStart(2,'0')}</span><span class="pz-n">${a===0?`<i class="pz-t">${T[k]}</i>`:''}${esc(m)}${sp.length?`<small>${esc(sp.join('｜'))}</small>`:''}</span><span class="pz-q">×${r[2]}</span><span class="pz-p">${r[3].toLocaleString('en-US')}</span></div>`}).join('');};
+document.getElementById('pz').innerHTML=`<div class="pz-col">${grp(G[0])}${grp(G[1])}</div><div class="pz-col">${grp(G[2])}${grp(G[3])}</div>`;
+})();
+</script>
+<script>(()=>{
+const stage=document.getElementById('stage'),slides=[...document.querySelectorAll('.slide')],pg=document.getElementById('pg'),toast=document.getElementById('toast');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,hasG=typeof gsap!=='undefined';
+let cur=-1,editing=false,tl=null;
+const fit=()=>{const vv=window.visualViewport,w=vv?vv.width:innerWidth,h=vv?vv.height:innerHeight,s=Math.min(w/1920,h/1080),x=(w-1920*s)/2,y=(h-1080*s)/2;
+  stage.style.transform=`translate(${x}px,${y}px) scale(${s})`;};
+addEventListener('resize',fit);addEventListener('orientationchange',()=>setTimeout(fit,150));window.visualViewport&&visualViewport.addEventListener('resize',fit);fit();
+(()=>{const h=document.getElementById('rotHint');let closed=false;try{closed=sessionStorage.getItem('rotHint')==='1'}catch(e){}
+  if(!closed)h.classList.add('show');h.querySelector('button').onclick=()=>{h.classList.remove('show');try{sessionStorage.setItem('rotHint','1')}catch(e){}};})();
+const pad=n=>String(n).padStart(2,'0');
+const fmt=(v,pre)=>(pre||'')+Math.round(v).toLocaleString('en-US');
+function animate(s){
+  if(!hasG||reduce)return;
+  tl&&tl.progress(1).kill();
+  tl=gsap.timeline({defaults:{ease:'power3.out',duration:.8}});
+  const rv=s.querySelectorAll('.rv');
+  if(rv.length)tl.fromTo(rv,{autoAlpha:0,y:36},{autoAlpha:1,y:0,stagger:.06},0);
+  const d=s.querySelector('.cv-disc');if(d)tl.from(d,{scale:.6,autoAlpha:0,duration:1.2,ease:'expo.out'},0);
+  const r=s.querySelector('.cv-ring');if(r)tl.from(r,{scale:0,duration:.9,ease:'back.out(1.6)'},.5);
+  const ph=s.querySelector('.cv-photo');if(ph)tl.from(ph,{y:140,rotation:-4,autoAlpha:0,duration:1.1,ease:'expo.out'},.25);
+  const bars=s.querySelectorAll('.bar');if(bars.length)tl.from(bars,{scaleX:0,duration:1,stagger:.08,ease:'power4.out'},.3);
+  const vals=s.querySelectorAll('.bval');if(vals.length)tl.from(vals,{autoAlpha:0,x:-12,stagger:.08},.6);
+  const tb=s.querySelectorAll('.tl-bar i');if(tb.length)tl.from(tb,{scaleX:0,duration:.5,stagger:.05,ease:'power2.out'},.2);
+  const sb=s.querySelectorAll('.split-bar span');if(sb.length)tl.from(sb,{scaleX:0,duration:.6,stagger:.07,ease:'power3.out'},.5);
+  s.querySelectorAll('.num[data-n]').forEach(el=>{const n=+el.dataset.n,pre=el.dataset.pre||'',o={v:0};
+    tl.to(o,{v:n,duration:1.4,ease:'power2.out',onUpdate:()=>{el.textContent=fmt(o.v,pre)},onComplete:()=>{el.textContent=fmt(n,pre)}},.25);});
+}
+function go(n){
+  n=(n+slides.length)%slides.length;if(n===cur)return;
+  if(cur>=0)slides[cur].classList.remove('on');
+  cur=n;slides[cur].classList.add('on');
+  pg.textContent=`${pad(cur+1)} / ${pad(slides.length)}`;
+  try{history.replaceState(null,'','#'+(cur+1))}catch(e){}
+  animate(slides[cur]);
+  window.__slideHook&&window.__slideHook(slides[cur]);
+}
+window.__go=n=>go(n);
+document.querySelectorAll('.ag-list li[data-go]').forEach(li=>{li.tabIndex=0;li.setAttribute('role','link');const f=()=>{if(!editing)go(+li.dataset.go-1)};li.addEventListener('click',f);li.addEventListener('keydown',e=>{if(e.key==='Enter'){e.stopPropagation();f()}});});
+function msg(t){toast.textContent=t;toast.classList.add('show');clearTimeout(msg.t);msg.t=setTimeout(()=>toast.classList.remove('show'),2200);}
+function full(){document.fullscreenElement?document.exitFullscreen?.():document.documentElement.requestFullscreen?.().catch(()=>msg('此瀏覽器不支援全螢幕'));}
+const sel='.h1,.h2,.kick,h3,p,li span,.ag-t em,.blab,.bval,.ft,.lnum,.stat span,.tl-it span,.act p,.act .w,.sc p,.pend p,.clause,.pz-n,.pz-p';
+function edit(){
+  editing=!editing;document.body.classList.toggle('editing',editing);
+  if(editing&&tl)tl.progress(1);
+  stage.querySelectorAll(sel).forEach(e=>editing?e.setAttribute('contenteditable','true'):e.removeAttribute('contenteditable'));
+  document.querySelector('#edit span').textContent=editing?'完成':'編輯';
+  msg(editing?'編輯模式：點文字即可修改，按「完成」結束':'已結束編輯，可按「儲存」下載');
+}
+function save(){
+  if(editing)edit();
+  const c=document.documentElement.cloneNode(true);
+  c.querySelectorAll('.slide').forEach(s=>s.classList.remove('on'));
+  c.querySelectorAll('[style]').forEach(e=>{if(e.closest('.slide')&&!e.closest('.tl-bar')&&!e.closest('.split-bar')&&!e.classList.contains('bar')){['opacity','visibility','transform','translate','rotate','scale'].forEach(p=>e.style.removeProperty(p));if(!e.getAttribute('style'))e.removeAttribute('style');}});
+  c.querySelectorAll('.bar,.tl-bar i,.split-bar span').forEach(e=>{e.style.removeProperty('transform');});
+  const st=c.querySelector('#stage');st.removeAttribute('style');st.classList.remove('is-hero','is-end');c.querySelector('body').classList.remove('editing');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['<!DOCTYPE html>\n'+c.outerHTML],{type:'text/html'}));
+  a.download='2026尾牙_籌備會議簡報.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);msg('已下載修改後的 HTML 檔');
+}
+document.addEventListener('keydown',e=>{
+  if(editing){if(e.key==='Escape')edit();return;}
+  if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur+1)}
+  else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur-1)}
+  else if(e.key==='Home')go(0);else if(e.key==='End')go(slides.length-1);
+  else if(/^f$/i.test(e.key))full();else if(/^e$/i.test(e.key))edit();
+});
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+document.getElementById('full').onclick=full;document.getElementById('edit').onclick=edit;document.getElementById('save').onclick=save;
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx==null||editing)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)go(cur+(dx<0?1:-1));sx=null});
+window.__startDeck=()=>{const h=parseInt(location.hash.slice(1));go(h>=1&&h<=slides.length?h-1:0);};
+})();
+</script>
+<script>(()=>{
+const hero=document.querySelector('.slide.hero');if(!hero)return;
+const G=typeof gsap!=='undefined',rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const vid=document.getElementById('hx-vid'),stage=document.getElementById('stage');
+let ambient=[],userPaused=false,tl=null,glitchT=null,rafId=null,active=false;
+/* particles */
+const c=document.getElementById('hx-pt'),ctx=c.getContext('2d'),SIG=[217,180,138],WH=[242,238,232];
+const pts=Array.from({length:110},()=>({x:Math.random()*1920,y:Math.random()*1080,r:Math.random()*1.6+.3,vx:(Math.random()-.5)*.22,vy:(Math.random()-.5)*.22,a:Math.random()*.22+.05,rgb:Math.random()>.72?SIG:WH,ph:Math.random()*6.28}));
+function draw(){ctx.clearRect(0,0,1920,1080);const t=Date.now()/1000;
+  for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0)p.x=1920;else if(p.x>1920)p.x=0;if(p.y<0)p.y=1080;else if(p.y>1080)p.y=0;
+  const a=p.a*(.5+.5*Math.sin(t+p.ph));ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);ctx.fillStyle=`rgba(${p.rgb[0]},${p.rgb[1]},${p.rgb[2]},${a})`;ctx.fill();}
+  rafId=requestAnimationFrame(draw);}
+function tryPlay(){if(!userPaused&&vid)vid.play().catch(()=>{});}
+function startAmbient(){
+  if(!G||rm)return;
+  if(ambient.length){if(!userPaused)ambient.forEach(a=>a.resume());return;}
+  const cam=gsap.timeline({repeat:-1,defaults:{ease:'sine.inOut',force3D:true}});
+  cam.set('.hx-cam',{xPercent:-2.4,yPercent:-1.2,scale:1.06,rotation:-.2}).to('.hx-cam',{xPercent:2.4,yPercent:1,scale:1.12,rotation:.18,duration:5}).to('.hx-cam',{xPercent:.3,yPercent:-2,scale:1.15,rotation:-.1,duration:4}).to('.hx-cam',{xPercent:-2.4,yPercent:-1.2,scale:1.06,rotation:-.2,duration:5});
+  ambient.push(cam,
+    gsap.fromTo('.hx-sweep.a',{xPercent:0,autoAlpha:0},{xPercent:520,autoAlpha:.75,duration:6.4,repeat:-1,repeatDelay:2.8,ease:'power1.inOut'}),
+    gsap.fromTo('.hx-sweep.b',{xPercent:0,autoAlpha:0},{xPercent:-650,autoAlpha:.55,duration:8.2,repeat:-1,repeatDelay:3.6,ease:'power1.inOut'}),
+    gsap.fromTo('.hx-energy',{xPercent:-10,yPercent:10,scale:.86,autoAlpha:.18},{xPercent:105,yPercent:-34,scale:1.28,autoAlpha:.6,duration:10.5,repeat:-1,yoyo:true,ease:'sine.inOut'}),
+    gsap.to('.hx-glow',{scale:1.35,duration:5,repeat:-1,yoyo:true,ease:'sine.inOut'}));
+}
+function pauseAmbient(){ambient.forEach(a=>a.pause());}
+/* glitch */
+function glitch(){
+  if(!active||rm)return;
+  const a=hero.querySelector('.ga'),b=hero.querySelector('.gb');
+  gsap.set([a,b],{opacity:1});a.style.animation='hgc1 .17s steps(1) 2 forwards';b.style.animation='hgc2 .13s steps(1) 2 forwards';
+  gsap.to('.hx-tb',{x:'+='+((Math.random()-.5)*9),skewX:(Math.random()-.5)*3,duration:.06,yoyo:true,repeat:3,ease:'none',overwrite:'auto',onComplete:()=>gsap.set('.hx-tb',{skewX:0,x:0})});
+  setTimeout(()=>{gsap.set([a,b],{opacity:0});a.style.animation=b.style.animation='none';sched();},300);
+}
+function sched(){clearTimeout(glitchT);if(active)glitchT=setTimeout(glitch,4000+Math.random()*5000);}
+function count(el){const n=+el.dataset.hn,f=el.dataset.fmt,o={v:0};
+  if(!G||rm){el.textContent=f?n.toLocaleString('en-US'):n;return;}
+  gsap.to(o,{v:n,duration:1.3,ease:'power3.out',onUpdate:()=>{const v=Math.round(o.v);el.textContent=f?v.toLocaleString('en-US'):v}});}
+function enter(){
+  active=true;stage.classList.add('is-hero');tryPlay();if(!rafId)draw();startAmbient();
+  if(!G||rm){hero.querySelectorAll('[data-hn]').forEach(count);
+    gsap&&gsap.set&&gsap.set(['.hx-top','.hx-eye','.hx-ticker','.hx-corner'],{autoAlpha:1});return;}
+  tl&&tl.kill();
+  gsap.set('.hx-in',{yPercent:112,rotation:2});gsap.set(['.hx-top','.hx-eye'],{autoAlpha:0});
+  gsap.set('.hx-top',{y:-22});gsap.set('.hx-eye',{y:-14});
+  gsap.set(['.hx-corner','.hx-ticker'],{autoAlpha:0});gsap.set('.hx-corner path',{strokeDashoffset:84});
+  gsap.set('.hx-div',{clipPath:'inset(0 100% 0 0)'});gsap.set('.hx-vrule',{scaleY:0});
+  tl=gsap.timeline({defaults:{ease:'power3.out'}});
+  tl.to('.hx-vrule',{scaleY:1,duration:1.15},.15)
+    .to('.hx-top',{y:0,autoAlpha:1,duration:.55},.3)
+    .to('.hx-glow',{autoAlpha:1,duration:1},.3)
+    .to('.hx-eye',{y:0,autoAlpha:1,duration:.55,ease:'back.out(1.2)'},.45)
+    .to('.hx-in',{yPercent:0,rotation:0,duration:.9,stagger:.2,ease:'power4.out'},.6)
+    .to('.hx-div',{clipPath:'inset(0 0% 0 0)',duration:.8,ease:'power3.inOut'},1.45)
+    .set('.hx-corner',{autoAlpha:1},2.2).to('.hx-corner path',{strokeDashoffset:0,duration:.55,stagger:.12,ease:'power2.out'},2.2)
+    .to('.hx-ticker',{autoAlpha:1,duration:.45},2.55)
+    .add(sched,3);
+}
+function leave(){active=false;stage.classList.remove('is-hero');clearTimeout(glitchT);pauseAmbient();if(vid)vid.pause();if(rafId){cancelAnimationFrame(rafId);rafId=null;}}
+/* mouse parallax + glow (hero only) */
+if(G&&!rm&&matchMedia('(pointer: fine)').matches){
+  const xg=gsap.quickTo('.hx-glow','x',{duration:.7,ease:'power1.out'}),yg=gsap.quickTo('.hx-glow','y',{duration:.7,ease:'power1.out'});
+  const xt=gsap.quickTo('.hx-stage','x',{duration:2.4,ease:'power1.out'}),yt=gsap.quickTo('.hx-stage','y',{duration:2.4,ease:'power1.out'});
+  stage.addEventListener('mousemove',e=>{if(!active)return;const r=stage.getBoundingClientRect(),sx=(e.clientX-r.left)/r.width,sy=(e.clientY-r.top)/r.height;
+    xg(sx*1920);yg(sy*1080);xt((sx-.5)*-20);yt((sy-.5)*-10);},{passive:true});
+}
+/* video toggle */
+const vb=document.getElementById('hx-vbtn'),ip=document.getElementById('hx-ip'),ipl=document.getElementById('hx-ipl');
+vb.addEventListener('click',()=>{
+  userPaused=!userPaused;
+  if(userPaused){vid.pause();pauseAmbient();}else{tryPlay();ambient.forEach(a=>a.resume());}
+  vb.setAttribute('aria-pressed',String(!userPaused));vb.setAttribute('aria-label',userPaused?'播放背景動態':'暫停背景動態');
+  ip.hidden=userPaused;ipl.hidden=!userPaused;vb.querySelector('span').textContent=userPaused?'播放':'暫停';
+});
+
+window.__slideHook=s=>{s===hero?enter():(active&&leave())};
+if(hero.classList.contains('on'))enter();
+})();
+</script>
+<script>(()=>{
+const pg=document.querySelector('.slide.endpg');if(!pg)return;
+const stage=document.getElementById('stage'),G=typeof gsap!=='undefined',rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cv=document.getElementById('end-field'),gl=cv.getContext('webgl')||cv.getContext('experimental-webgl');
+let prog=null,uT=null,raf=null,tl=null,active=false,t0=0;
+function sh(t,s){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);return gl.getShaderParameter(x,gl.COMPILE_STATUS)?x:null;}
+if(gl){const vs=sh(gl.VERTEX_SHADER,"attribute vec2 p;void main(){gl_Position=vec4(p,0.0,1.0);}");
+ const fs=sh(gl.FRAGMENT_SHADER,["precision mediump float;uniform vec2 resolution;uniform float time;",
+ "float ring(vec2 uv,float r,float w){return smoothstep(w,0.0,abs(length(uv)-r));}",
+ "void main(){vec2 uv=(gl_FragCoord.xy*2.0-resolution.xy)/min(resolution.x,resolution.y);float t=time*0.16;float d=length(uv);float a=atan(uv.y,uv.x);float c=0.0;",
+ "for(int i=0;i<9;i++){float fi=float(i);float r=fract(fi*0.126+t*0.052)*1.65;c+=ring(uv,r,0.006+fi*0.0008)*(0.13-fi*0.01);}",
+ "float arms=pow(abs(cos(a*4.0-t)),18.0)*smoothstep(1.35,0.0,d)*0.08;float hz=exp(-abs(uv.y+sin(uv.x*3.0+t)*0.02)*21.0)*0.12;",
+ "vec3 base=vec3(0.01,0.02,0.05);vec3 white=vec3(0.96,0.95,0.93);vec3 gold=vec3(0.85,0.70,0.54);",
+ "vec3 col=base+white*(c*0.5+arms*0.7+hz*0.25)+gold*(c*0.55+hz*0.9);gl_FragColor=vec4(col,1.0);}"].join("\n"));
+ if(vs&&fs){prog=gl.createProgram();gl.attachShader(prog,vs);gl.attachShader(prog,fs);gl.linkProgram(prog);
+  if(gl.getProgramParameter(prog,gl.LINK_STATUS)){gl.useProgram(prog);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);
+   gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);const p=gl.getAttribLocation(prog,'p');gl.enableVertexAttribArray(p);gl.vertexAttribPointer(p,2,gl.FLOAT,false,0,0);
+   gl.viewport(0,0,1920,1080);gl.uniform2f(gl.getUniformLocation(prog,'resolution'),1920,1080);uT=gl.getUniformLocation(prog,'time');}else prog=null;}}
+function draw(ts){if(prog){gl.uniform1f(uT,rm?6:(ts-t0)*0.001+4);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);}if(!rm)raf=requestAnimationFrame(draw);}
+const q=s=>pg.querySelectorAll(s);
+function build(){
+  tl=gsap.timeline({repeat:-1,repeatDelay:.24,defaults:{ease:'expo.out'}});
+  tl.set([q('.en-top'),q('.en-bot')],{autoAlpha:0,y:i=>i?12:-12}).set(q('.en-rule'),{autoAlpha:0,x:-18})
+    .set(q('.en-ch'),{autoAlpha:0,yPercent:96,rotationX:-34,filter:'blur(16px)'}).set(q('.en-dither'),{autoAlpha:0,scaleX:0})
+    .set(q('.en-en'),{autoAlpha:0,y:18,letterSpacing:'0.06em',filter:'blur(0px)'}).set(q('.en-side'),{autoAlpha:0,x:18}).set(q('.en-bars i'),{scaleY:.2,autoAlpha:.4})
+    .addLabel('in',0)
+    .to([q('.en-top'),q('.en-bot')],{autoAlpha:1,y:0,duration:.68,stagger:.08},'in')
+    .to(q('.en-rule'),{autoAlpha:1,x:0,duration:.64},'in+=0.16')
+    .to(q('.en-ch'),{autoAlpha:1,yPercent:0,rotationX:0,filter:'blur(0px)',duration:.98,stagger:.075,ease:'back.out(1.2)'},'in+=0.28')
+    .to(q('.en-dither'),{autoAlpha:.6,scaleX:1,duration:.62,ease:'power3.inOut'},'in+=0.82')
+    .to(q('.en-en'),{autoAlpha:1,y:0,letterSpacing:'0.23em',duration:.86},'in+=0.88')
+    .to(q('.en-side'),{autoAlpha:1,x:0,duration:.72},'in+=1.0')
+    .to(q('.en-bars i'),{autoAlpha:.75,scaleY:1,duration:.5,stagger:.045,ease:'power2.out'},'in+=1.1')
+    .to(q('.en-bars i'),{scaleY:()=>.35+Math.random()*.65,duration:.42,repeat:7,yoyo:true,stagger:.035,ease:'sine.inOut'},'in+=1.7')
+    .to({},{duration:3.25}).addLabel('out')
+    .to(q('.en-side'),{autoAlpha:0,x:16,duration:.36,ease:'power2.in'},'out')
+    .to(q('.en-en'),{autoAlpha:0,y:-14,letterSpacing:'0.08em',filter:'blur(7px)',duration:.48,ease:'power2.in'},'out+=0.04')
+    .to(q('.en-dither'),{autoAlpha:0,scaleX:0,duration:.34,ease:'power2.in'},'out+=0.08')
+    .to(q('.en-ch'),{autoAlpha:0,yPercent:-30,filter:'blur(10px)',duration:.54,stagger:.034,ease:'power2.in'},'out+=0.12')
+    .to(q('.en-rule'),{autoAlpha:0,x:-14,duration:.34,ease:'power2.in'},'out+=0.08')
+    .to([q('.en-top'),q('.en-bot')],{autoAlpha:0,y:i=>i?12:-12,duration:.4,stagger:.04,ease:'power2.in'},'out+=0.18')
+    .to({},{duration:.72});
+}
+function enter(){active=true;stage.classList.add('is-end');t0=performance.now();if(!raf)raf=requestAnimationFrame(draw);
+  if(!G||rm)return; if(!tl)build(); tl.restart();}
+function leave(){if(!active)return;active=false;stage.classList.remove('is-end');if(raf){cancelAnimationFrame(raf);raf=null;}if(tl)tl.pause();}
+const prev=window.__slideHook;
+window.__slideHook=s=>{prev&&prev(s);s===pg?enter():leave();};
+if(pg.classList.contains('on'))enter();
+})();
+</script>
+<script>(()=>{
+/* roadmap */
+const D=JSON.parse(document.getElementById('rmpData').textContent),IC=window.__IC;
+const root=document.querySelector('.rmp'),tabs=root.querySelector('.rmp-tabs'),pills=root.querySelector('.rmp-pills'),board=root.querySelector('.rmp-board');
+const tip=document.createElement('div');tip.className='rmp-tip';root.closest('.slide').appendChild(tip);
+let view=0,focus=-1;
+function line(){const ln=board.querySelector('.rmp-line'),ds=board.querySelectorAll('.rmp-col .rmp-node:first-of-type .rmp-dot');if(ds.length<2||!ln)return;
+ const br=board.getBoundingClientRect();if(!br.width)return;const k=board.offsetWidth/br.width||1,a=ds[0].getBoundingClientRect(),z=ds[ds.length-1].getBoundingClientRect();
+ ln.style.left=((a.left-br.left+a.width/2)*k)+'px';ln.style.width=((z.left-a.left)*k)+'px';ln.style.top=((a.top-br.top+a.height/2)*k-1.5)+'px';}
+function render(){const v=D.v[view],n=v.cols.length;
+ tabs.innerHTML=D.v.map((x,i)=>`<button class="rmp-tab${i===view?' on':''}" role="tab" aria-selected="${i===view}" data-i="${i}">${x.name}</button>`).join('');
+ pills.innerHTML=v.cols.map((c,i)=>`<button class="rmp-pill${focus>=0&&focus!==i?' dim':''}" style="background:${D.C[i%8]}" data-i="${i}" aria-pressed="${focus===i}">${c.pill}</button>`).join('');
+ board.classList.toggle('f',focus>=0);
+ board.style.gridTemplateColumns=`repeat(${n},${n>6?'minmax(0,1fr)':'minmax(0,260px)'})`;
+ board.innerHTML='<div class="rmp-line"></div>'+v.cols.map((c,i)=>{const col=D.C[i%8];return `<section class="rmp-col${focus>=0?(focus===i?' focus':' dim'):''}" style="background:${D.T[i%8]}"><h4 style="color:${col}">${c.pill}</h4><span class="rmp-own" style="background:${col}">${c.owner}</span>${c.nodes.map((x,j)=>`<button class="rmp-node" data-c="${i}" data-k="${j}" aria-label="${x.l}：${x.d}"><span class="rmp-dot" style="background:${col}">${IC[x.i]||''}</span><span class="rmp-lab">${x.l}</span></button>`).join('')}</section>`}).join('');
+ tabs.querySelectorAll('.rmp-tab').forEach(b=>b.onclick=e=>{e.stopPropagation();view=+b.dataset.i;focus=-1;render()});
+ pills.querySelectorAll('.rmp-pill').forEach(b=>b.onclick=e=>{e.stopPropagation();const i=+b.dataset.i;focus=focus===i?-1:i;render()});
+ board.querySelectorAll('.rmp-node').forEach(b=>{const x=v.cols[+b.dataset.c].nodes[+b.dataset.k];
+  const show=()=>{const s=root.closest('.slide'),sr=s.getBoundingClientRect(),k=s.offsetWidth/sr.width||1,r=b.querySelector('.rmp-dot').getBoundingClientRect();tip.textContent=x.d;tip.classList.add('on');
+   let L=(r.left-sr.left+r.width/2)*k-210;L=Math.max(40,Math.min(L,s.offsetWidth-460));tip.style.left=L+'px';tip.style.top=((r.top-sr.top)*k-tip.offsetHeight-12)+'px';};
+  b.onmouseenter=show;b.onfocus=show;b.onmouseleave=b.onblur=()=>tip.classList.remove('on');b.onclick=e=>{e.stopPropagation();show()};});
+ requestAnimationFrame(line);}
+render();addEventListener('resize',line);document.fonts&&document.fonts.ready.then(line);
+const prev=window.__slideHook;window.__slideHook=s=>{prev&&prev(s);if(s.classList.contains('rmslide'))setTimeout(line,60);};
+window.__startDeck();
+})();
+</script>
+</body></html>
